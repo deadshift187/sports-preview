@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T08:02:01Z",
+ "generated": "2026-11-29T08:32:01Z",
  "leagues": {
   "WTA": {
    "group": "Tennis",
@@ -103,7 +103,7 @@
   "Formula 1": {
    "group": "Racing",
    "league": "tsdb:formula-1",
-   "games": 11,
+   "games": 12,
    "watch_confirmed": 2,
    "watch_any": 2,
    "listen_any": 0,
@@ -535,7 +535,7 @@
   "Formula 2": {
    "group": "Racing",
    "league": "tsdb:formula-2",
-   "games": 2,
+   "games": 3,
    "watch_confirmed": 0,
    "watch_any": 0,
    "listen_any": 0,
