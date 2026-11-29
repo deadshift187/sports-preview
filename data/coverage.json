@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T09:32:01Z",
+ "generated": "2026-11-29T10:02:01Z",
  "leagues": {
   "WTA": {
    "group": "Tennis",
@@ -64,15 +64,6 @@
    "listen_any": 0,
    "listen_team": 0
   },
-  "AEW": {
-   "group": "Fights",
-   "league": "tsdb:aew",
-   "games": 2,
-   "watch_confirmed": 0,
-   "watch_any": 0,
-   "listen_any": 0,
-   "listen_team": 0
-  },
   "Quaid-e-Azam Trophy Silver League 2026/27": {
    "group": "Cricket",
    "league": "quaid-e-azam-trophy-silver-league-2026-27",
@@ -82,39 +73,12 @@
    "listen_any": 0,
    "listen_team": 0
   },
-  "V8 Supercars": {
-   "group": "Racing",
-   "league": "tsdb:v8-supercars",
-   "games": 1,
-   "watch_confirmed": 0,
-   "watch_any": 0,
-   "listen_any": 0,
-   "listen_team": 0
-  },
-  "AFL Womens": {
-   "group": "Other",
-   "league": "tsdb:afl-womens",
-   "games": 1,
-   "watch_confirmed": 0,
-   "watch_any": 0,
-   "listen_any": 0,
-   "listen_team": 0
-  },
   "Formula 1": {
    "group": "Racing",
-   "league": "tsdb:formula-1",
-   "games": 12,
+   "league": "f1",
+   "games": 10,
    "watch_confirmed": 2,
    "watch_any": 2,
-   "listen_any": 0,
-   "listen_team": 0
-  },
-  "Russian Volleyball Super League": {
-   "group": "Other",
-   "league": "tsdb:russian-volleyball-super-league",
-   "games": 4,
-   "watch_confirmed": 0,
-   "watch_any": 0,
    "listen_any": 0,
    "listen_team": 0
   },
@@ -400,7 +364,7 @@
   "German Handball-Bundesliga": {
    "group": "Other",
    "league": "tsdb:german-handball-bundesliga",
-   "games": 10,
+   "games": 13,
    "watch_confirmed": 0,
    "watch_any": 0,
    "listen_any": 0,
@@ -586,6 +550,15 @@
    "listen_any": 0,
    "listen_team": 0
   },
+  "Russian Volleyball Super League": {
+   "group": "Other",
+   "league": "tsdb:russian-volleyball-super-league",
+   "games": 2,
+   "watch_confirmed": 0,
+   "watch_any": 0,
+   "listen_any": 0,
+   "listen_team": 0
+  },
   "England Lions tour of South Africa 2026/27": {
    "group": "Cricket",
    "league": "england-lions-tour-of-south-africa-2026-27",
@@ -643,6 +616,15 @@
   "TNA Wrestling": {
    "group": "Fights",
    "league": "tsdb:tna-wrestling",
+   "games": 1,
+   "watch_confirmed": 0,
+   "watch_any": 0,
+   "listen_any": 0,
+   "listen_team": 0
+  },
+  "AEW": {
+   "group": "Fights",
+   "league": "tsdb:aew",
    "games": 1,
    "watch_confirmed": 0,
    "watch_any": 0,
