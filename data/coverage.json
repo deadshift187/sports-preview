@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T14:02:01Z",
+ "generated": "2026-11-30T14:32:01Z",
  "leagues": {
   "WTA": {
    "group": "Tennis",
@@ -400,7 +400,7 @@
   "Liga Profesional (ARG)": {
    "group": "Soccer",
    "league": "argentina",
-   "games": 2,
+   "games": 4,
    "watch_confirmed": 0,
    "watch_any": 0,
    "listen_any": 0,
@@ -427,9 +427,9 @@
   "Liga MX": {
    "group": "Soccer",
    "league": "ligamx",
-   "games": 2,
+   "games": 4,
    "watch_confirmed": 0,
-   "watch_any": 2,
+   "watch_any": 4,
    "listen_any": 0,
    "listen_team": 0
   },
