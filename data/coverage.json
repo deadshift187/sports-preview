@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T13:02:01Z",
+ "generated": "2026-11-30T13:32:01Z",
  "leagues": {
   "WTA": {
    "group": "Tennis",
@@ -742,6 +742,15 @@
   "India Women tour of South Africa 2026/27": {
    "group": "Cricket",
    "league": "india-women-tour-of-south-africa-2026-27",
+   "games": 1,
+   "watch_confirmed": 0,
+   "watch_any": 0,
+   "listen_any": 0,
+   "listen_team": 0
+  },
+  "Indian Street Premier League": {
+   "group": "Cricket",
+   "league": "indian-street-premier-league",
    "games": 1,
    "watch_confirmed": 0,
    "watch_any": 0,
