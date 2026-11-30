@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T23:02:01Z",
+ "generated": "2026-11-30T23:32:01Z",
  "leagues": {
   "WTA": {
    "group": "Tennis",
@@ -221,7 +221,7 @@
    "group": "Soccer",
    "league": "epl",
    "games": 26,
-   "watch_confirmed": 6,
+   "watch_confirmed": 16,
    "watch_any": 26,
    "listen_any": 0,
    "listen_team": 0
@@ -545,7 +545,7 @@
    "group": "Soccer",
    "league": "mls",
    "games": 8,
-   "watch_confirmed": 5,
+   "watch_confirmed": 3,
    "watch_any": 8,
    "listen_any": 0,
    "listen_team": 0
