@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T08:02:02Z",
+ "generated": "2026-12-01T08:32:02Z",
  "leagues": {
   "DP World Tour": {
    "group": "Golf",
@@ -716,6 +716,15 @@
    "group": "Tennis",
    "league": "atp",
    "games": 1,
+   "watch_confirmed": 0,
+   "watch_any": 0,
+   "listen_any": 0,
+   "listen_team": 0
+  },
+  "CEV Champions League": {
+   "group": "Other",
+   "league": "tsdb:cev-champions-league",
+   "games": 3,
    "watch_confirmed": 0,
    "watch_any": 0,
    "listen_any": 0,
