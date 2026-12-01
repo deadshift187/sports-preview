@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T17:02:02Z",
+ "generated": "2026-12-01T17:32:02Z",
  "leagues": {
   "DP World Tour": {
    "group": "Golf",
@@ -76,7 +76,7 @@
   "Women's Int'l Friendly": {
    "group": "Soccer",
    "league": "wfriendly",
-   "games": 41,
+   "games": 43,
    "watch_confirmed": 0,
    "watch_any": 0,
    "listen_any": 0,
@@ -194,7 +194,7 @@
    "group": "Basketball",
    "league": "nba",
    "games": 46,
-   "watch_confirmed": 37,
+   "watch_confirmed": 38,
    "watch_any": 46,
    "listen_any": 46,
    "listen_team": 44
