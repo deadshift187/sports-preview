@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T08:32:02Z",
+ "generated": "2026-12-01T09:02:02Z",
  "leagues": {
   "DP World Tour": {
    "group": "Golf",
@@ -244,10 +244,10 @@
    "listen_any": 33,
    "listen_team": 33
   },
-  "WWE": {
+  "Sendai Girls": {
    "group": "Fights",
-   "league": "tsdb:wwe",
-   "games": 4,
+   "league": "tsdb:sendai-girls",
+   "games": 1,
    "watch_confirmed": 0,
    "watch_any": 0,
    "listen_any": 0,
@@ -261,6 +261,15 @@
    "watch_any": 46,
    "listen_any": 46,
    "listen_team": 44
+  },
+  "WWE": {
+   "group": "Fights",
+   "league": "tsdb:wwe",
+   "games": 4,
+   "watch_confirmed": 0,
+   "watch_any": 0,
+   "listen_any": 0,
+   "listen_team": 0
   },
   "NFL": {
    "group": "Football",
