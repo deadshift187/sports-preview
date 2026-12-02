@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T13:02:01Z",
+ "generated": "2026-12-02T13:32:01Z",
  "leagues": {
   "India tour of New Zealand 2026/27": {
    "group": "Cricket",
@@ -316,6 +316,15 @@
    "listen_any": 0,
    "listen_team": 0
   },
+  "Quaid-e-Azam Trophy Silver League 2026/27": {
+   "group": "Cricket",
+   "league": "quaid-e-azam-trophy-silver-league-2026-27",
+   "games": 1,
+   "watch_confirmed": 0,
+   "watch_any": 0,
+   "listen_any": 0,
+   "listen_team": 0
+  },
   "DP World Tour": {
    "group": "Golf",
    "league": "dpwt",
@@ -340,15 +349,6 @@
    "games": 1,
    "watch_confirmed": 1,
    "watch_any": 1,
-   "listen_any": 0,
-   "listen_team": 0
-  },
-  "Quaid-e-Azam Trophy Silver League 2026/27": {
-   "group": "Cricket",
-   "league": "quaid-e-azam-trophy-silver-league-2026-27",
-   "games": 1,
-   "watch_confirmed": 0,
-   "watch_any": 0,
    "listen_any": 0,
    "listen_team": 0
   },
