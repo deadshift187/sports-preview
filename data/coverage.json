@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T03:02:01Z",
+ "generated": "2026-12-02T03:32:01Z",
  "leagues": {
   "DP World Tour": {
    "group": "Golf",
@@ -394,6 +394,15 @@
    "games": 4,
    "watch_confirmed": 0,
    "watch_any": 4,
+   "listen_any": 0,
+   "listen_team": 0
+  },
+  "Prime Minister Cup Women's National Cricket Tournament": {
+   "group": "Cricket",
+   "league": "prime-minister-cup-women-s-national-cricket-tournament",
+   "games": 16,
+   "watch_confirmed": 0,
+   "watch_any": 0,
    "listen_any": 0,
    "listen_team": 0
   },
