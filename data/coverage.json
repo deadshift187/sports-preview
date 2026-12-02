@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T20:32:01Z",
+ "generated": "2026-12-02T21:02:01Z",
  "leagues": {
   "India tour of New Zealand 2026/27": {
    "group": "Cricket",
@@ -140,7 +140,7 @@
    "group": "Basketball",
    "league": "wcbb",
    "games": 411,
-   "watch_confirmed": 397,
+   "watch_confirmed": 398,
    "watch_any": 411,
    "listen_any": 36,
    "listen_team": 36
@@ -167,7 +167,7 @@
    "group": "Soccer",
    "league": "epl",
    "games": 20,
-   "watch_confirmed": 10,
+   "watch_confirmed": 20,
    "watch_any": 20,
    "listen_any": 0,
    "listen_team": 0
