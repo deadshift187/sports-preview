@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T08:02:01Z",
+ "generated": "2026-12-02T08:32:01Z",
  "leagues": {
   "India tour of New Zealand 2026/27": {
    "group": "Cricket",
@@ -694,19 +694,19 @@
    "listen_any": 0,
    "listen_team": 0
   },
-  "Liga Profesional (ARG)": {
-   "group": "Soccer",
-   "league": "argentina",
-   "games": 2,
+  "Plunket Shield": {
+   "group": "Cricket",
+   "league": "plunket-shield",
+   "games": 3,
    "watch_confirmed": 0,
    "watch_any": 0,
    "listen_any": 0,
    "listen_team": 0
   },
-  "Plunket Shield": {
-   "group": "Cricket",
-   "league": "plunket-shield",
-   "games": 3,
+  "Liga Profesional (ARG)": {
+   "group": "Soccer",
+   "league": "argentina",
+   "games": 2,
    "watch_confirmed": 0,
    "watch_any": 0,
    "listen_any": 0,
