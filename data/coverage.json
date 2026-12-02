@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T13:32:01Z",
+ "generated": "2026-12-02T15:02:01Z",
  "leagues": {
   "India tour of New Zealand 2026/27": {
    "group": "Cricket",
@@ -460,9 +460,9 @@
    "listen_any": 14,
    "listen_team": 14
   },
-  "Gelephu Men's T20I Series 2026/27": {
+  "Gelephu Men's T20I Series": {
    "group": "Cricket",
-   "league": "gelephu-men-s-t20i-series-2026-27",
+   "league": "gelephu-men-s-t20i-series",
    "games": 10,
    "watch_confirmed": 0,
    "watch_any": 0,
