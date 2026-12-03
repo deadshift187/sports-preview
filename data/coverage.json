@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T12:02:02Z",
+ "generated": "2026-12-03T12:32:01Z",
  "leagues": {
   "WTA": {
    "group": "Tennis",
@@ -680,6 +680,15 @@
    "group": "Soccer",
    "league": "argentina",
    "games": 2,
+   "watch_confirmed": 0,
+   "watch_any": 0,
+   "listen_any": 0,
+   "listen_team": 0
+  },
+  "European Womens Handball Championship": {
+   "group": "Other",
+   "league": "tsdb:european-womens-handball-championship",
+   "games": 3,
    "watch_confirmed": 0,
    "watch_any": 0,
    "listen_any": 0,
