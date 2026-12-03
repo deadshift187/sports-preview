@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T14:02:01Z",
+ "generated": "2026-12-03T14:32:01Z",
  "leagues": {
   "WTA": {
    "group": "Tennis",
@@ -688,7 +688,7 @@
   "European Womens Handball Championship": {
    "group": "Other",
    "league": "tsdb:european-womens-handball-championship",
-   "games": 3,
+   "games": 6,
    "watch_confirmed": 0,
    "watch_any": 0,
    "listen_any": 0,
