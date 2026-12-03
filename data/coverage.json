@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T08:02:01Z",
+ "generated": "2026-12-03T08:32:01Z",
  "leagues": {
   "WTA": {
    "group": "Tennis",
@@ -7,15 +7,6 @@
    "games": 2,
    "watch_confirmed": 0,
    "watch_any": 2,
-   "listen_any": 0,
-   "listen_team": 0
-  },
-  "WWE": {
-   "group": "Fights",
-   "league": "tsdb:wwe",
-   "games": 3,
-   "watch_confirmed": 0,
-   "watch_any": 0,
    "listen_any": 0,
    "listen_team": 0
   },
@@ -28,28 +19,10 @@
    "listen_any": 0,
    "listen_team": 0
   },
-  "NJPW": {
+  "WWE": {
    "group": "Fights",
-   "league": "tsdb:njpw",
-   "games": 7,
-   "watch_confirmed": 0,
-   "watch_any": 0,
-   "listen_any": 0,
-   "listen_team": 0
-  },
-  "EHF European League": {
-   "group": "Other",
-   "league": "tsdb:ehf-european-league",
-   "games": 3,
-   "watch_confirmed": 0,
-   "watch_any": 0,
-   "listen_any": 0,
-   "listen_team": 0
-  },
-  "German 1. Bundesliga": {
-   "group": "Other",
-   "league": "tsdb:german-1-bundesliga",
-   "games": 12,
+   "league": "tsdb:wwe",
+   "games": 2,
    "watch_confirmed": 0,
    "watch_any": 0,
    "listen_any": 0,
@@ -100,6 +73,15 @@
    "listen_any": 0,
    "listen_team": 0
   },
+  "NJPW": {
+   "group": "Fights",
+   "league": "tsdb:njpw",
+   "games": 6,
+   "watch_confirmed": 0,
+   "watch_any": 0,
+   "listen_any": 0,
+   "listen_team": 0
+  },
   "International League T20": {
    "group": "Cricket",
    "league": "international-league-t20",
@@ -140,6 +122,15 @@
    "group": "Other",
    "league": "tsdb:ehf-champions-league",
    "games": 5,
+   "watch_confirmed": 0,
+   "watch_any": 0,
+   "listen_any": 0,
+   "listen_team": 0
+  },
+  "German 1. Bundesliga": {
+   "group": "Other",
+   "league": "tsdb:german-1-bundesliga",
+   "games": 9,
    "watch_confirmed": 0,
    "watch_any": 0,
    "listen_any": 0,
@@ -706,7 +697,7 @@
   "CEV Champions League": {
    "group": "Other",
    "league": "tsdb:cev-champions-league",
-   "games": 5,
+   "games": 6,
    "watch_confirmed": 0,
    "watch_any": 0,
    "listen_any": 0,
@@ -826,6 +817,15 @@
    "games": 18,
    "watch_confirmed": 18,
    "watch_any": 18,
+   "listen_any": 0,
+   "listen_team": 0
+  },
+  "French Ligue A Mens Volleyball": {
+   "group": "Other",
+   "league": "tsdb:french-ligue-a-mens-volleyball",
+   "games": 1,
+   "watch_confirmed": 0,
+   "watch_any": 0,
    "listen_any": 0,
    "listen_team": 0
   }
