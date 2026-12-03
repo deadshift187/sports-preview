@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T10:02:01Z",
+ "generated": "2026-12-03T10:32:01Z",
  "leagues": {
   "WTA": {
    "group": "Tennis",
@@ -175,7 +175,7 @@
   "TNA Wrestling": {
    "group": "Fights",
    "league": "tsdb:tna-wrestling",
-   "games": 1,
+   "games": 2,
    "watch_confirmed": 0,
    "watch_any": 0,
    "listen_any": 0,
