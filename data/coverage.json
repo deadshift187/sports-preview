@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T11:32:02Z",
+ "generated": "2026-12-04T12:02:02Z",
  "leagues": {
   "WTA": {
    "group": "Tennis",
@@ -248,7 +248,7 @@
    "group": "Basketball",
    "league": "mcbb",
    "games": 378,
-   "watch_confirmed": 364,
+   "watch_confirmed": 367,
    "watch_any": 378,
    "listen_any": 26,
    "listen_team": 26
@@ -478,28 +478,10 @@
    "listen_any": 10,
    "listen_team": 1
   },
-  "Boxing": {
-   "group": "Fights",
-   "league": "tsdb:boxing",
-   "games": 2,
-   "watch_confirmed": 0,
-   "watch_any": 0,
-   "listen_any": 0,
-   "listen_team": 0
-  },
   "Formula 2": {
    "group": "Racing",
    "league": "tsdb:formula-2",
    "games": 2,
-   "watch_confirmed": 0,
-   "watch_any": 0,
-   "listen_any": 0,
-   "listen_team": 0
-  },
-  "Oktagon MMA": {
-   "group": "Fights",
-   "league": "tsdb:oktagon-mma",
-   "games": 1,
    "watch_confirmed": 0,
    "watch_any": 0,
    "listen_any": 0,
@@ -565,6 +547,24 @@
    "games": 1,
    "watch_confirmed": 1,
    "watch_any": 1,
+   "listen_any": 0,
+   "listen_team": 0
+  },
+  "Boxing": {
+   "group": "Fights",
+   "league": "tsdb:boxing",
+   "games": 2,
+   "watch_confirmed": 0,
+   "watch_any": 0,
+   "listen_any": 0,
+   "listen_team": 0
+  },
+  "Oktagon MMA": {
+   "group": "Fights",
+   "league": "tsdb:oktagon-mma",
+   "games": 1,
+   "watch_confirmed": 0,
+   "watch_any": 0,
    "listen_any": 0,
    "listen_team": 0
   },
