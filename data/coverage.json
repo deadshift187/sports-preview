@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T16:32:02Z",
+ "generated": "2026-12-04T17:02:02Z",
  "leagues": {
   "WTA": {
    "group": "Tennis",
@@ -595,15 +595,6 @@
    "listen_any": 0,
    "listen_team": 0
   },
-  "India Women tour of South Africa 2026/27": {
-   "group": "Cricket",
-   "league": "india-women-tour-of-south-africa-2026-27",
-   "games": 2,
-   "watch_confirmed": 0,
-   "watch_any": 0,
-   "listen_any": 0,
-   "listen_team": 0
-  },
   "Indian Street Premier League": {
    "group": "Cricket",
    "league": "indian-street-premier-league",
@@ -715,6 +706,15 @@
   "England tour of South Africa 2026/27": {
    "group": "Cricket",
    "league": "england-tour-of-south-africa-2026-27",
+   "games": 1,
+   "watch_confirmed": 0,
+   "watch_any": 0,
+   "listen_any": 0,
+   "listen_team": 0
+  },
+  "India Women tour of South Africa 2026/27": {
+   "group": "Cricket",
+   "league": "india-women-tour-of-south-africa-2026-27",
    "games": 1,
    "watch_confirmed": 0,
    "watch_any": 0,
