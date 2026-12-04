@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T10:02:02Z",
+ "generated": "2026-12-04T10:32:02Z",
  "leagues": {
   "WTA": {
    "group": "Tennis",
@@ -253,24 +253,6 @@
    "listen_any": 26,
    "listen_team": 26
   },
-  "BKFC": {
-   "group": "Fights",
-   "league": "tsdb:bkfc",
-   "games": 1,
-   "watch_confirmed": 0,
-   "watch_any": 0,
-   "listen_any": 0,
-   "listen_team": 0
-  },
-  "ROH": {
-   "group": "Fights",
-   "league": "tsdb:roh",
-   "games": 1,
-   "watch_confirmed": 0,
-   "watch_any": 0,
-   "listen_any": 0,
-   "listen_team": 0
-  },
   "NHL": {
    "group": "Hockey",
    "league": "nhl",
@@ -365,6 +347,15 @@
    "group": "Fights",
    "league": "tsdb:njpw",
    "games": 5,
+   "watch_confirmed": 0,
+   "watch_any": 0,
+   "listen_any": 0,
+   "listen_team": 0
+  },
+  "ONE": {
+   "group": "Fights",
+   "league": "tsdb:one",
+   "games": 2,
    "watch_confirmed": 0,
    "watch_any": 0,
    "listen_any": 0,
