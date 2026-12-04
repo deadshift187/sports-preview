@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T17:02:02Z",
+ "generated": "2026-12-04T17:32:02Z",
  "leagues": {
   "WTA": {
    "group": "Tennis",
@@ -757,6 +757,15 @@
    "listen_any": 0,
    "listen_team": 0
   },
+  "Cambodia tour of Indonesia 2026/27": {
+   "group": "Cricket",
+   "league": "cambodia-tour-of-indonesia-2026-27",
+   "games": 3,
+   "watch_confirmed": 0,
+   "watch_any": 0,
+   "listen_any": 0,
+   "listen_team": 0
+  },
   "Bangladesh Women tour of New Zealand 2026/27": {
    "group": "Cricket",
    "league": "bangladesh-women-tour-of-new-zealand-2026-27",
@@ -824,15 +833,6 @@
    "group": "Other",
    "league": "tsdb:pdc-darts",
    "games": 1,
-   "watch_confirmed": 0,
-   "watch_any": 0,
-   "listen_any": 0,
-   "listen_team": 0
-  },
-  "Cambodia tour of Indonesia 2026/27": {
-   "group": "Cricket",
-   "league": "cambodia-tour-of-indonesia-2026-27",
-   "games": 2,
    "watch_confirmed": 0,
    "watch_any": 0,
    "listen_any": 0,
