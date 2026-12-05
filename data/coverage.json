@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T11:02:01Z",
+ "generated": "2026-12-05T11:32:01Z",
  "leagues": {
   "WTA": {
    "group": "Tennis",
@@ -868,15 +868,6 @@
   "Mali tour of Gambia 2026/27": {
    "group": "Cricket",
    "league": "mali-tour-of-gambia-2026-27",
-   "games": 1,
-   "watch_confirmed": 0,
-   "watch_any": 0,
-   "listen_any": 0,
-   "listen_team": 0
-  },
-  "Quaid-e-Azam Trophy Silver League 2026/27": {
-   "group": "Cricket",
-   "league": "quaid-e-azam-trophy-silver-league-2026-27",
    "games": 1,
    "watch_confirmed": 0,
    "watch_any": 0,
