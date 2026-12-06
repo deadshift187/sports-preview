@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T10:32:01Z",
+ "generated": "2026-12-06T11:02:01Z",
  "leagues": {
   "WTA": {
    "group": "Tennis",
@@ -382,10 +382,10 @@
   "College Football": {
    "group": "Football",
    "league": "cfb",
-   "games": 7,
-   "watch_confirmed": 7,
-   "watch_any": 7,
-   "listen_any": 7,
+   "games": 6,
+   "watch_confirmed": 6,
+   "watch_any": 6,
+   "listen_any": 6,
    "listen_team": 0
   },
   "NHL": {
