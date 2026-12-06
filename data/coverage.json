@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T04:32:01Z",
+ "generated": "2026-12-06T05:32:01Z",
  "leagues": {
   "WTA": {
    "group": "Tennis",
@@ -373,11 +373,11 @@
   "NBA": {
    "group": "Basketball",
    "league": "nba",
-   "games": 38,
+   "games": 39,
    "watch_confirmed": 30,
-   "watch_any": 38,
-   "listen_any": 38,
-   "listen_team": 37
+   "watch_any": 39,
+   "listen_any": 39,
+   "listen_team": 38
   },
   "NHL": {
    "group": "Hockey",
