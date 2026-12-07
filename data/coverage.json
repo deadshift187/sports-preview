@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T09:32:02Z",
+ "generated": "2026-12-07T10:02:02Z",
  "leagues": {
   "WTA": {
    "group": "Tennis",
@@ -70,33 +70,6 @@
    "games": 2,
    "watch_confirmed": 1,
    "watch_any": 1,
-   "listen_any": 0,
-   "listen_team": 0
-  },
-  "World Snooker": {
-   "group": "Other",
-   "league": "tsdb:world-snooker",
-   "games": 2,
-   "watch_confirmed": 0,
-   "watch_any": 0,
-   "listen_any": 0,
-   "listen_team": 0
-  },
-  "German 1. Bundesliga": {
-   "group": "Other",
-   "league": "tsdb:german-1-bundesliga",
-   "games": 10,
-   "watch_confirmed": 0,
-   "watch_any": 0,
-   "listen_any": 0,
-   "listen_team": 0
-  },
-  "Boxing": {
-   "group": "Fights",
-   "league": "tsdb:boxing",
-   "games": 2,
-   "watch_confirmed": 0,
-   "watch_any": 0,
    "listen_any": 0,
    "listen_team": 0
   },
@@ -259,6 +232,15 @@
    "games": 16,
    "watch_confirmed": 16,
    "watch_any": 16,
+   "listen_any": 0,
+   "listen_team": 0
+  },
+  "German 1. Bundesliga": {
+   "group": "Other",
+   "league": "tsdb:german-1-bundesliga",
+   "games": 7,
+   "watch_confirmed": 0,
+   "watch_any": 0,
    "listen_any": 0,
    "listen_team": 0
   },
@@ -748,6 +730,15 @@
    "listen_any": 0,
    "listen_team": 0
   },
+  "Boxing": {
+   "group": "Fights",
+   "league": "tsdb:boxing",
+   "games": 1,
+   "watch_confirmed": 0,
+   "watch_any": 0,
+   "listen_any": 0,
+   "listen_team": 0
+  },
   "European Rugby Champions Cup": {
    "group": "Rugby",
    "league": "european-rugby-champions-cup",
@@ -860,6 +851,15 @@
    "group": "Cricket",
    "league": "vijay-hazare-trophy",
    "games": 19,
+   "watch_confirmed": 0,
+   "watch_any": 0,
+   "listen_any": 0,
+   "listen_team": 0
+  },
+  "World Snooker": {
+   "group": "Other",
+   "league": "tsdb:world-snooker",
+   "games": 1,
    "watch_confirmed": 0,
    "watch_any": 0,
    "listen_any": 0,
