@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T14:32:01Z",
+ "generated": "2026-12-08T15:02:01Z",
  "leagues": {
   "DP World Tour": {
    "group": "Golf",
@@ -226,10 +226,10 @@
    "listen_any": 0,
    "listen_team": 0
   },
-  "WWE": {
+  "Marigold": {
    "group": "Fights",
-   "league": "tsdb:wwe",
-   "games": 5,
+   "league": "tsdb:marigold",
+   "games": 1,
    "watch_confirmed": 0,
    "watch_any": 0,
    "listen_any": 0,
@@ -243,6 +243,15 @@
    "watch_any": 47,
    "listen_any": 47,
    "listen_team": 46
+  },
+  "WWE": {
+   "group": "Fights",
+   "league": "tsdb:wwe",
+   "games": 5,
+   "watch_confirmed": 0,
+   "watch_any": 0,
+   "listen_any": 0,
+   "listen_team": 0
   },
   "NFL": {
    "group": "Football",
