@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T17:32:01Z",
+ "generated": "2026-12-08T18:02:01Z",
  "leagues": {
   "DP World Tour": {
    "group": "Golf",
@@ -41,6 +41,33 @@
    "group": "Cricket",
    "league": "plunket-shield",
    "games": 6,
+   "watch_confirmed": 0,
+   "watch_any": 0,
+   "listen_any": 0,
+   "listen_team": 0
+  },
+  "CMLL": {
+   "group": "Fights",
+   "league": "tsdb:cmll",
+   "games": 1,
+   "watch_confirmed": 0,
+   "watch_any": 0,
+   "listen_any": 0,
+   "listen_team": 0
+  },
+  "DDT Pro": {
+   "group": "Fights",
+   "league": "tsdb:ddt-pro",
+   "games": 1,
+   "watch_confirmed": 0,
+   "watch_any": 0,
+   "listen_any": 0,
+   "listen_team": 0
+  },
+  "Dragon Gate": {
+   "group": "Fights",
+   "league": "tsdb:dragon-gate",
+   "games": 1,
    "watch_confirmed": 0,
    "watch_any": 0,
    "listen_any": 0,
@@ -709,6 +736,15 @@
    "games": 2,
    "watch_confirmed": 2,
    "watch_any": 2,
+   "listen_any": 0,
+   "listen_team": 0
+  },
+  "Under-19 Women's T20 Asia Cup": {
+   "group": "Cricket",
+   "league": "under-19-women-s-t20-asia-cup",
+   "games": 4,
+   "watch_confirmed": 0,
+   "watch_any": 0,
    "listen_any": 0,
    "listen_team": 0
   },
