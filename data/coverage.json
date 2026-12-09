@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T05:02:02Z",
+ "generated": "2026-12-09T05:32:01Z",
  "leagues": {
   "DP World Tour": {
    "group": "Golf",
@@ -269,7 +269,7 @@
    "watch_confirmed": 37,
    "watch_any": 47,
    "listen_any": 47,
-   "listen_team": 46
+   "listen_team": 47
   },
   "WWE": {
    "group": "Fights",
