@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T08:02:02Z",
+ "generated": "2026-12-09T08:32:02Z",
  "leagues": {
   "Quaid-e-Azam Trophy Gold 2026/27": {
    "group": "Cricket",
@@ -13,15 +13,6 @@
   "Plunket Shield": {
    "group": "Cricket",
    "league": "plunket-shield",
-   "games": 6,
-   "watch_confirmed": 0,
-   "watch_any": 0,
-   "listen_any": 0,
-   "listen_team": 0
-  },
-  "Russian Volleyball Super League": {
-   "group": "Other",
-   "league": "tsdb:russian-volleyball-super-league",
    "games": 6,
    "watch_confirmed": 0,
    "watch_any": 0,
@@ -175,7 +166,7 @@
   "World Snooker": {
    "group": "Other",
    "league": "tsdb:world-snooker",
-   "games": 8,
+   "games": 9,
    "watch_confirmed": 0,
    "watch_any": 0,
    "listen_any": 0,
@@ -463,7 +454,7 @@
   "Danish Mens Handball League": {
    "group": "Other",
    "league": "tsdb:danish-mens-handball-league",
-   "games": 3,
+   "games": 6,
    "watch_confirmed": 0,
    "watch_any": 0,
    "listen_any": 0,
@@ -518,6 +509,15 @@
    "group": "Cricket",
    "league": "under-19-women-s-t20-asia-cup",
    "games": 12,
+   "watch_confirmed": 0,
+   "watch_any": 0,
+   "listen_any": 0,
+   "listen_team": 0
+  },
+  "Russian Volleyball Super League": {
+   "group": "Other",
+   "league": "tsdb:russian-volleyball-super-league",
+   "games": 8,
    "watch_confirmed": 0,
    "watch_any": 0,
    "listen_any": 0,
