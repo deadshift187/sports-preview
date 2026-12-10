@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T08:02:01Z",
+ "generated": "2026-12-10T08:32:01Z",
  "leagues": {
   "Quaid-e-Azam Trophy Gold 2026/27": {
    "group": "Cricket",
@@ -482,6 +482,15 @@
    "group": "Cricket",
    "league": "under-19-women-s-t20-asia-cup",
    "games": 12,
+   "watch_confirmed": 0,
+   "watch_any": 0,
+   "listen_any": 0,
+   "listen_team": 0
+  },
+  "Hong Kong Women's All Stars T20 Series": {
+   "group": "Cricket",
+   "league": "hong-kong-women-s-all-stars-t20-series",
+   "games": 3,
    "watch_confirmed": 0,
    "watch_any": 0,
    "listen_any": 0,
