@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T09:02:01Z",
+ "generated": "2026-12-10T09:32:01Z",
  "leagues": {
   "Quaid-e-Azam Trophy Gold 2026/27": {
    "group": "Cricket",
@@ -19,37 +19,19 @@
    "listen_any": 0,
    "listen_team": 0
   },
-  "WWE": {
-   "group": "Fights",
-   "league": "tsdb:wwe",
-   "games": 7,
-   "watch_confirmed": 0,
-   "watch_any": 0,
-   "listen_any": 0,
-   "listen_team": 0
-  },
-  "NJPW": {
-   "group": "Fights",
-   "league": "tsdb:njpw",
-   "games": 4,
-   "watch_confirmed": 0,
-   "watch_any": 0,
-   "listen_any": 0,
-   "listen_team": 0
-  },
-  "CEV Champions League": {
-   "group": "Other",
-   "league": "tsdb:cev-champions-league",
-   "games": 6,
-   "watch_confirmed": 0,
-   "watch_any": 0,
-   "listen_any": 0,
-   "listen_team": 0
-  },
   "World Snooker": {
    "group": "Other",
    "league": "tsdb:world-snooker",
    "games": 10,
+   "watch_confirmed": 0,
+   "watch_any": 0,
+   "listen_any": 0,
+   "listen_team": 0
+  },
+  "WWE": {
+   "group": "Fights",
+   "league": "tsdb:wwe",
+   "games": 6,
    "watch_confirmed": 0,
    "watch_any": 0,
    "listen_any": 0,
@@ -154,6 +136,15 @@
    "listen_any": 0,
    "listen_team": 0
   },
+  "NJPW": {
+   "group": "Fights",
+   "league": "tsdb:njpw",
+   "games": 3,
+   "watch_confirmed": 0,
+   "watch_any": 0,
+   "listen_any": 0,
+   "listen_team": 0
+  },
   "Uzbekistan tour of Singapore 2026/27": {
    "group": "Cricket",
    "league": "uzbekistan-tour-of-singapore-2026-27",
@@ -176,6 +167,15 @@
    "group": "Cricket",
    "league": "international-league-t20",
    "games": 9,
+   "watch_confirmed": 0,
+   "watch_any": 0,
+   "listen_any": 0,
+   "listen_team": 0
+  },
+  "CEV Champions League": {
+   "group": "Other",
+   "league": "tsdb:cev-champions-league",
+   "games": 3,
    "watch_confirmed": 0,
    "watch_any": 0,
    "listen_any": 0,
