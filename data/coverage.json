@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-10T07:32:01Z",
+ "generated": "2026-12-10T08:02:01Z",
  "leagues": {
   "Quaid-e-Azam Trophy Gold 2026/27": {
    "group": "Cricket",
    "league": "quaid-e-azam-trophy-gold-2026-27",
-   "games": 5,
+   "games": 4,
    "watch_confirmed": 0,
    "watch_any": 0,
    "listen_any": 0,
@@ -19,15 +19,6 @@
    "listen_any": 0,
    "listen_team": 0
   },
-  "Marigold": {
-   "group": "Fights",
-   "league": "tsdb:marigold",
-   "games": 1,
-   "watch_confirmed": 0,
-   "watch_any": 0,
-   "listen_any": 0,
-   "listen_team": 0
-  },
   "WWE": {
    "group": "Fights",
    "league": "tsdb:wwe",
@@ -37,72 +28,9 @@
    "listen_any": 0,
    "listen_team": 0
   },
-  "Naresh Shrestha Memorial U19 Men's National Cricket Tournament 2026/27": {
-   "group": "Cricket",
-   "league": "naresh-shrestha-memorial-u19-men-s-national-cricket-tournament-2026-27",
-   "games": 3,
-   "watch_confirmed": 0,
-   "watch_any": 0,
-   "listen_any": 0,
-   "listen_team": 0
-  },
-  "England A Women tour of India 2026/27": {
-   "group": "Cricket",
-   "league": "england-a-women-tour-of-india-2026-27",
-   "games": 3,
-   "watch_confirmed": 0,
-   "watch_any": 0,
-   "listen_any": 0,
-   "listen_team": 0
-  },
-  "Gelephu Men's T20I Series": {
-   "group": "Cricket",
-   "league": "gelephu-men-s-t20i-series",
-   "games": 10,
-   "watch_confirmed": 0,
-   "watch_any": 0,
-   "listen_any": 0,
-   "listen_team": 0
-  },
   "NJPW": {
    "group": "Fights",
    "league": "tsdb:njpw",
-   "games": 4,
-   "watch_confirmed": 0,
-   "watch_any": 0,
-   "listen_any": 0,
-   "listen_team": 0
-  },
-  "Indian Street Premier League": {
-   "group": "Cricket",
-   "league": "indian-street-premier-league",
-   "games": 16,
-   "watch_confirmed": 0,
-   "watch_any": 0,
-   "listen_any": 0,
-   "listen_team": 0
-  },
-  "International League T20": {
-   "group": "Cricket",
-   "league": "international-league-t20",
-   "games": 9,
-   "watch_confirmed": 0,
-   "watch_any": 0,
-   "listen_any": 0,
-   "listen_team": 0
-  },
-  "College Basketball (W)": {
-   "group": "Basketball",
-   "league": "wcbb",
-   "games": 342,
-   "watch_confirmed": 330,
-   "watch_any": 342,
-   "listen_any": 34,
-   "listen_team": 34
-  },
-  "European Womens Handball Championship": {
-   "group": "Other",
-   "league": "tsdb:european-womens-handball-championship",
    "games": 4,
    "watch_confirmed": 0,
    "watch_any": 0,
@@ -118,51 +46,6 @@
    "listen_any": 0,
    "listen_team": 0
   },
-  "Champions League": {
-   "group": "Soccer",
-   "league": "ucl",
-   "games": 18,
-   "watch_confirmed": 18,
-   "watch_any": 18,
-   "listen_any": 0,
-   "listen_team": 0
-  },
-  "EFL Championship": {
-   "group": "Soccer",
-   "league": "efl",
-   "games": 24,
-   "watch_confirmed": 12,
-   "watch_any": 12,
-   "listen_any": 0,
-   "listen_team": 0
-  },
-  "PLL Lacrosse": {
-   "group": "Other",
-   "league": "pll",
-   "games": 8,
-   "watch_confirmed": 8,
-   "watch_any": 8,
-   "listen_any": 0,
-   "listen_team": 0
-  },
-  "Pakistan Women tour of West Indies 2026/27": {
-   "group": "Cricket",
-   "league": "pakistan-women-tour-of-west-indies-2026-27",
-   "games": 4,
-   "watch_confirmed": 0,
-   "watch_any": 0,
-   "listen_any": 0,
-   "listen_team": 0
-  },
-  "College Basketball (M)": {
-   "group": "Basketball",
-   "league": "mcbb",
-   "games": 398,
-   "watch_confirmed": 388,
-   "watch_any": 398,
-   "listen_any": 32,
-   "listen_team": 32
-  },
   "World Snooker": {
    "group": "Other",
    "league": "tsdb:world-snooker",
@@ -172,28 +55,10 @@
    "listen_any": 0,
    "listen_team": 0
   },
-  "NBA": {
-   "group": "Basketball",
-   "league": "nba",
-   "games": 56,
-   "watch_confirmed": 45,
-   "watch_any": 56,
-   "listen_any": 56,
-   "listen_team": 56
-  },
-  "NHL": {
-   "group": "Hockey",
-   "league": "nhl",
-   "games": 65,
-   "watch_confirmed": 65,
-   "watch_any": 65,
-   "listen_any": 65,
-   "listen_team": 65
-  },
   "New Zealand tour of Australia 2026/27": {
    "group": "Cricket",
    "league": "new-zealand-tour-of-australia-2026-27",
-   "games": 1,
+   "games": 2,
    "watch_confirmed": 0,
    "watch_any": 0,
    "listen_any": 0,
@@ -202,7 +67,16 @@
   "ICC Cricket World Cup Qualifier Play-off": {
    "group": "Cricket",
    "league": "icc-cricket-world-cup-qualifier-play-off",
-   "games": 12,
+   "games": 14,
+   "watch_confirmed": 0,
+   "watch_any": 0,
+   "listen_any": 0,
+   "listen_team": 0
+  },
+  "Gelephu Men's T20I Series": {
+   "group": "Cricket",
+   "league": "gelephu-men-s-t20i-series",
+   "games": 8,
    "watch_confirmed": 0,
    "watch_any": 0,
    "listen_any": 0,
@@ -211,7 +85,7 @@
   "Prime Minister Cup Women's National Cricket Tournament": {
    "group": "Cricket",
    "league": "prime-minister-cup-women-s-national-cricket-tournament",
-   "games": 19,
+   "games": 20,
    "watch_confirmed": 0,
    "watch_any": 0,
    "listen_any": 0,
@@ -247,7 +121,7 @@
   "England tour of South Africa 2026/27": {
    "group": "Cricket",
    "league": "england-tour-of-south-africa-2026-27",
-   "games": 1,
+   "games": 2,
    "watch_confirmed": 0,
    "watch_any": 0,
    "listen_any": 0,
@@ -256,7 +130,7 @@
   "CSA 4-Day Series Division 1": {
    "group": "Cricket",
    "league": "csa-4-day-series-division-1",
-   "games": 2,
+   "games": 6,
    "watch_confirmed": 0,
    "watch_any": 0,
    "listen_any": 0,
@@ -274,7 +148,7 @@
   "Logan Cup": {
    "group": "Cricket",
    "league": "logan-cup",
-   "games": 2,
+   "games": 4,
    "watch_confirmed": 0,
    "watch_any": 0,
    "listen_any": 0,
@@ -289,12 +163,66 @@
    "listen_any": 0,
    "listen_team": 0
   },
+  "Indian Street Premier League": {
+   "group": "Cricket",
+   "league": "indian-street-premier-league",
+   "games": 16,
+   "watch_confirmed": 0,
+   "watch_any": 0,
+   "listen_any": 0,
+   "listen_team": 0
+  },
+  "International League T20": {
+   "group": "Cricket",
+   "league": "international-league-t20",
+   "games": 9,
+   "watch_confirmed": 0,
+   "watch_any": 0,
+   "listen_any": 0,
+   "listen_team": 0
+  },
+  "College Basketball (M)": {
+   "group": "Basketball",
+   "league": "mcbb",
+   "games": 360,
+   "watch_confirmed": 350,
+   "watch_any": 360,
+   "listen_any": 27,
+   "listen_team": 27
+  },
+  "College Basketball (W)": {
+   "group": "Basketball",
+   "league": "wcbb",
+   "games": 352,
+   "watch_confirmed": 340,
+   "watch_any": 352,
+   "listen_any": 33,
+   "listen_team": 33
+  },
+  "European Womens Handball Championship": {
+   "group": "Other",
+   "league": "tsdb:european-womens-handball-championship",
+   "games": 1,
+   "watch_confirmed": 0,
+   "watch_any": 0,
+   "listen_any": 0,
+   "listen_team": 0
+  },
   "EHF Champions League": {
    "group": "Other",
    "league": "tsdb:ehf-champions-league",
    "games": 2,
    "watch_confirmed": 0,
    "watch_any": 0,
+   "listen_any": 0,
+   "listen_team": 0
+  },
+  "Champions League": {
+   "group": "Soccer",
+   "league": "ucl",
+   "games": 9,
+   "watch_confirmed": 9,
+   "watch_any": 9,
    "listen_any": 0,
    "listen_team": 0
   },
@@ -316,6 +244,24 @@
    "listen_any": 0,
    "listen_team": 0
   },
+  "EFL Championship": {
+   "group": "Soccer",
+   "league": "efl",
+   "games": 16,
+   "watch_confirmed": 9,
+   "watch_any": 9,
+   "listen_any": 0,
+   "listen_team": 0
+  },
+  "PLL Lacrosse": {
+   "group": "Other",
+   "league": "pll",
+   "games": 6,
+   "watch_confirmed": 6,
+   "watch_any": 6,
+   "listen_any": 0,
+   "listen_team": 0
+  },
   "International Friendly": {
    "group": "Soccer",
    "league": "friendly",
@@ -324,6 +270,15 @@
    "watch_any": 1,
    "listen_any": 0,
    "listen_team": 0
+  },
+  "NHL": {
+   "group": "Hockey",
+   "league": "nhl",
+   "games": 63,
+   "watch_confirmed": 63,
+   "watch_any": 63,
+   "listen_any": 63,
+   "listen_team": 63
   },
   "AEW": {
    "group": "Fights",
@@ -352,6 +307,15 @@
    "listen_any": 0,
    "listen_team": 0
   },
+  "Naresh Shrestha Memorial U19 Men's National Cricket Tournament 2026/27": {
+   "group": "Cricket",
+   "league": "naresh-shrestha-memorial-u19-men-s-national-cricket-tournament-2026-27",
+   "games": 1,
+   "watch_confirmed": 0,
+   "watch_any": 0,
+   "listen_any": 0,
+   "listen_team": 0
+  },
   "DP World Tour": {
    "group": "Golf",
    "league": "dpwt",
@@ -373,7 +337,7 @@
   "CSA 3-Day Series Division 2 2026/27": {
    "group": "Cricket",
    "league": "csa-3-day-series-division-2-2026-27",
-   "games": 3,
+   "games": 6,
    "watch_confirmed": 0,
    "watch_any": 0,
    "listen_any": 0,
@@ -391,18 +355,18 @@
   "Saudi Pro League": {
    "group": "Soccer",
    "league": "saudi",
-   "games": 14,
+   "games": 16,
    "watch_confirmed": 0,
-   "watch_any": 14,
+   "watch_any": 16,
    "listen_any": 0,
    "listen_team": 0
   },
   "Conference League": {
    "group": "Soccer",
    "league": "uecl",
-   "games": 18,
-   "watch_confirmed": 18,
-   "watch_any": 18,
+   "games": 36,
+   "watch_confirmed": 36,
+   "watch_any": 36,
    "listen_any": 0,
    "listen_team": 0
   },
@@ -460,6 +424,15 @@
    "listen_any": 0,
    "listen_team": 0
   },
+  "Pakistan Women tour of West Indies 2026/27": {
+   "group": "Cricket",
+   "league": "pakistan-women-tour-of-west-indies-2026-27",
+   "games": 4,
+   "watch_confirmed": 0,
+   "watch_any": 0,
+   "listen_any": 0,
+   "listen_team": 0
+  },
   "EVE": {
    "group": "Fights",
    "league": "tsdb:eve",
@@ -472,20 +445,29 @@
   "PDC Darts": {
    "group": "Other",
    "league": "tsdb:pdc-darts",
-   "games": 6,
+   "games": 7,
    "watch_confirmed": 0,
    "watch_any": 0,
    "listen_any": 0,
    "listen_team": 0
   },
+  "NBA": {
+   "group": "Basketball",
+   "league": "nba",
+   "games": 57,
+   "watch_confirmed": 45,
+   "watch_any": 57,
+   "listen_any": 57,
+   "listen_team": 57
+  },
   "NFL": {
    "group": "Football",
    "league": "nfl",
-   "games": 15,
-   "watch_confirmed": 15,
-   "watch_any": 15,
-   "listen_any": 15,
-   "listen_team": 15
+   "games": 16,
+   "watch_confirmed": 16,
+   "watch_any": 16,
+   "listen_any": 16,
+   "listen_team": 16
   },
   "Liga MX": {
    "group": "Soccer",
@@ -500,6 +482,15 @@
    "group": "Cricket",
    "league": "under-19-women-s-t20-asia-cup",
    "games": 12,
+   "watch_confirmed": 0,
+   "watch_any": 0,
+   "listen_any": 0,
+   "listen_team": 0
+  },
+  "England A Women tour of India 2026/27": {
+   "group": "Cricket",
+   "league": "england-a-women-tour-of-india-2026-27",
+   "games": 2,
    "watch_confirmed": 0,
    "watch_any": 0,
    "listen_any": 0,
@@ -616,7 +607,7 @@
   "Big Bash League": {
    "group": "Cricket",
    "league": "big-bash-league",
-   "games": 3,
+   "games": 4,
    "watch_confirmed": 0,
    "watch_any": 0,
    "listen_any": 0,
@@ -634,7 +625,7 @@
   "Mali tour of Gambia 2026/27": {
    "group": "Cricket",
    "league": "mali-tour-of-gambia-2026-27",
-   "games": 4,
+   "games": 5,
    "watch_confirmed": 0,
    "watch_any": 0,
    "listen_any": 0,
@@ -751,7 +742,7 @@
   "Women's National Cricket League": {
    "group": "Cricket",
    "league": "women-s-national-cricket-league",
-   "games": 3,
+   "games": 4,
    "watch_confirmed": 0,
    "watch_any": 0,
    "listen_any": 0,
@@ -796,9 +787,9 @@
   "Carabao Cup": {
    "group": "Soccer",
    "league": "carabao",
-   "games": 3,
-   "watch_confirmed": 3,
-   "watch_any": 3,
+   "games": 4,
+   "watch_confirmed": 4,
+   "watch_any": 4,
    "listen_any": 0,
    "listen_team": 0
   },
@@ -808,6 +799,24 @@
    "games": 9,
    "watch_confirmed": 9,
    "watch_any": 9,
+   "listen_any": 0,
+   "listen_team": 0
+  },
+  "Formula E": {
+   "group": "Racing",
+   "league": "tsdb:formula-e",
+   "games": 1,
+   "watch_confirmed": 0,
+   "watch_any": 0,
+   "listen_any": 0,
+   "listen_team": 0
+  },
+  "Major League 4-day Tournament 2026/27": {
+   "group": "Cricket",
+   "league": "major-league-4-day-tournament-2026-27",
+   "games": 6,
+   "watch_confirmed": 0,
+   "watch_any": 0,
    "listen_any": 0,
    "listen_team": 0
   }
