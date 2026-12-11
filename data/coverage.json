@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T05:32:01Z",
+ "generated": "2026-12-11T06:02:01Z",
  "leagues": {
   "Quaid-e-Azam Trophy Gold 2026/27": {
    "group": "Cricket",
@@ -283,7 +283,7 @@
   "AEW": {
    "group": "Fights",
    "league": "tsdb:aew",
-   "games": 2,
+   "games": 4,
    "watch_confirmed": 0,
    "watch_any": 0,
    "listen_any": 0,
