@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T02:02:01Z",
+ "generated": "2026-12-11T02:32:01Z",
  "leagues": {
   "Quaid-e-Azam Trophy Gold 2026/27": {
    "group": "Cricket",
@@ -256,9 +256,9 @@
   "PLL Lacrosse": {
    "group": "Other",
    "league": "pll",
-   "games": 6,
-   "watch_confirmed": 6,
-   "watch_any": 6,
+   "games": 8,
+   "watch_confirmed": 8,
+   "watch_any": 8,
    "listen_any": 0,
    "listen_team": 0
   },
