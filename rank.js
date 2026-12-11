@@ -87,7 +87,7 @@
       return { text: "On " + ch + " → " + top.freeNote + check, tone: "have", color: "green" };
     }
     if (top.cat === "have") return { text: "On " + ch + " → open " + svcName(services, top.open) + " (you have it)" + check, tone: "have", color: "gold" };
-    return { text: "On " + ch + " → needs " + svcName(services, top.open) + " (pay / download)" + check, tone: "need", color: "orange" };
+    return { text: "On " + ch + " → needs " + svcName(services, top.open) + " (subscription)" + check, tone: "need", color: "orange" };
   }
 
   // ---------------------------------------------------------------- MOVIES & TV ----

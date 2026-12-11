@@ -3,8 +3,8 @@
 // version every few minutes / on foreground / on launch. A new version installs in the background
 // and only swaps in when the page says it's safe (not mid-popup / typing) - see app.js.
 // SHELL is stamped per publish by build_public.py so each deploy is its own cache.
-var SHELL = "gf-22fb5513a1";   // build_public.py replaces this with gf-<timestamp>
-var SHELL_FILES = ["./index.html", "./config.js", "./app.css", "./app.js", "./rank.js", "./live.js"];
+var SHELL = "gf-c187a01d3b";   // build_public.py replaces this with gf-<timestamp>
+var SHELL_FILES = ["./index.html", "./config.js", "./app.css", "./app.js", "./rank.js", "./live.js", "./paywall.js"];
 var STATIC = ["./manifest.json", "./icon.svg", "./icon-192.png", "./icon-512.png"];
 
 self.addEventListener("install", function (e) {

@@ -4,10 +4,11 @@
   var el = function (t, c, x) { var e = document.createElement(t); if (c) e.className = c; if (x != null) e.textContent = x; return e; };
   // Public build (GitHub Pages) sets window.GF_PUBLIC and serves data/ beside index.html.
   var PUBLIC = !!window.GF_PUBLIC;
-  // My Bets is on by default; a store/individual-account build sets window.GF_BETS=false to remove it
-  // entirely (the tab AND all sportsbook links), so v1 can ship sports-only (no 18+/gambling review).
+  /*BETS:BEGIN*/
+  // Optional organizer module. Store builds (GF_BETS=0) strip every BETS block at build time.
   var BETS = (window.GF_BETS !== false);
   if (!BETS) { try { var _bt = document.querySelector('[data-v="bets"]'); if (_bt) _bt.style.display = "none"; } catch (e) {} }
+  /*BETS:END*/
   var BASE = /\/app\//.test(location.pathname) ? "../" : "./";
   var DATA = BASE + "data/games.json";
   // Apply the configurable app name (config.js) to the title + header, so renaming is one-string.
@@ -26,8 +27,8 @@
     set fav(v) { save("gf_fav", v); },
     get seen() { return load("gf_seen", false); },
     set seen(v) { save("gf_seen", v); },
-    get bets() { return load("gf_bets", []); },
-    set bets(v) { save("gf_bets", v); },
+    /*BETS:BEGIN*/get bets() { return load("gf_bets", []); },
+    set bets(v) { save("gf_bets", v); },/*BETS:END*/
     get ageOk() { return load("gf_age_ok", false); },
     set ageOk(v) { save("gf_age_ok", v); }
   };
@@ -45,7 +46,9 @@
     // First run: offer Setup, but never steal focus while the user is already typing a search.
     if (!store.seen) {
       store.seen = true; $("#welcome").hidden = false;
-      if (!state.q && document.activeElement !== $("#q")) openSettings();
+      // With the paywall on, the trial screen goes first and opens Setup when it closes.
+      if (window.GF_PAYWALL === true || /[?&]paywall=1/.test(location.search)) window.__GF_FIRST_RUN = true;
+      else if (!state.q && document.activeElement !== $("#q")) openSettings();
     }
   }).catch(function (e) {
     $("#list").innerHTML = '<div class="empty">Couldn\'t load the schedule.<br>Check your connection and reopen the app.</div>';
@@ -55,7 +58,7 @@
   // ---- header controls
   $("#views").addEventListener("click", function (e) {
     var b = e.target.closest("button"); if (!b) return;
-    state.view = b.dataset.v; syncSeg(); render();
+    state.view = b.dataset.v; state.focus = null; syncSeg(); render(); window.scrollTo(0, 0);
   });
   function syncSeg() { [].forEach.call($("#views").children, function (b) { var on = b.dataset.v === state.view; b.classList.toggle("on", on); b.setAttribute("role", "tab"); b.setAttribute("aria-selected", on ? "true" : "false"); }); }
   $("#q").addEventListener("input", function (e) { state.q = e.target.value.trim().toLowerCase(); render(); });
@@ -110,6 +113,13 @@
 
   function parse(s) { return s ? new Date(s) : null; }
   function fmtTime(d) { var tz = activeTz(); try { return d.toLocaleTimeString([], { hour: "numeric", minute: "2-digit", timeZone: tz }) + " " + tzShort(tz); } catch (e) { return d.toLocaleTimeString([], { hour: "numeric", minute: "2-digit" }); } }
+  // "Sun 10:00 AM PST" unless it's today ("10:00 AM PST") - a card must never hide WHICH day it is.
+  function whenLabel(g) {
+    var t = fmtTimeG(g), dk = fmtDayG(g);
+    if (dk === "Today") return t;
+    if (dk === "Tomorrow" || dk === "Yesterday") return dk + " · " + t;
+    try { return new Date(g.start).toLocaleDateString([], { weekday: "short", month: "short", day: "numeric", timeZone: activeTz() }) + " · " + t; } catch (e) { return t; }
+  }
   function fmtTimeG(g) { return g.time_tbd ? "Time TBD" : fmtTime(new Date(g.start)); }
   function dayKeyG(g) { return ymdInTz(new Date(g.start), activeTz()); }
   function dayKeyNow() { return ymdInTz(new Date(), activeTz()); }
@@ -250,7 +260,7 @@
       c.onclick = function () { state.focus = f; render(); };
       bar.appendChild(c);
     });
-    if (!favList().length) { var a = el("div", "fav addfav", "☆ Pin your teams in Setup"); a.onclick = openSettings; bar.appendChild(a); }
+    // (no "pin your teams" chip here - the For You card has the call to action)
   }
 
   var BIG = { nfl: 1, nba: 1, mlb: 1, nhl: 1, cfb: 1, epl: 1, ucl: 1, uel: 1, laliga: 1, seriea: 1, ufc: 1, mls: 1, wnba: 1 };
@@ -276,8 +286,8 @@
     // Search works from ANY tab: a non-empty query shows matching games across all days.
     if (state.q) { renderSearch(owned); return; }
     tzBanner();
-    if (state.view === "bets" && !BETS) state.view = "foryou";   // bets removed in this build
-    if (state.view === "bets") { renderBets(owned); return; }
+    /*BETS:BEGIN*/if (state.view === "bets" && !BETS) state.view = "foryou";/*BETS:END*/
+    /*BETS:BEGIN*/if (state.view === "bets") { renderBets(owned); return; }/*BETS:END*/
     if (state.view === "foryou") { renderForYou(owned); return; }
 
     var games = (state.data.games || []).filter(function (g) {
@@ -295,7 +305,7 @@
     });
     if (!games.length) {
       if (!(state.q && titles.length))  // if titles already shown for the search, don't nag
-        box.appendChild(el("div", "empty", state.mine ? "Nothing for your teams in this view. Tap Setup to follow more, or turn off My stuff." : "No games in this view."));
+        box.appendChild(el("div", "empty", state.mine ? "Nothing for your teams in this view. Tap Setup to follow more, or turn off My teams." : "No games in this view."));
       setFoot(); return;
     }
     var listed = games.filter(hasListing), other = games.filter(function (g) { return !hasListing(g); });
@@ -381,7 +391,11 @@
     var week = mine.filter(function (g) { var s = parse(g.start); return g.status !== "in" && s && dayKeyG(g) !== dayKeyNow(); });
 
     if (!favList().length) {
-      box.appendChild(el("div", "foryou-empty", "Pin your teams, leagues and sports to build your home. Tap “Setup”, or star anything in the app. (Try the Dodgers, Rams, Kings, soccer, UFC…)"));
+      var fe = el("div", "foryou-empty");
+      fe.appendChild(el("div", "fe-h", "Make it yours"));
+      fe.appendChild(el("div", "fe-p", "Pick your teams and the services you pay for. Your games float to the top, with the exact app to open."));
+      var feb = el("button", "fe-btn", "Pick my teams & services"); feb.onclick = openSettings; fe.appendChild(feb);
+      box.appendChild(fe);
     }
     if (mine.length) {
       section("Up next today", null, today.slice(0, 8));
@@ -399,6 +413,7 @@
     setFoot();
   }
 
+  /*BETS:BEGIN*/
   // ============================ MY BETS (organizer only) ============================
   // GAME FINDER never places, changes or settles a bet. It shows the user's OWN bets next to
   // the game and links OUT to the book/market. Plain links, no affiliate tags. Read-only.
@@ -558,11 +573,17 @@
       })
       .catch(function () { alert("Couldn't reach Polymarket's public API from here (it may be blocked by the browser). You can still add these by hand."); });
   }
+  /*BETS:END*/
 
+  // Privacy/Terms links: the hosted site when GF_LEGAL_BASE is set, else the copies bundled with the app.
+  function legalLinks() {
+    var base = window.GF_LEGAL_BASE || "./", ext = !!window.GF_LEGAL_BASE ? ' target="_blank" rel="noopener"' : "";
+    return '<a href="' + base + 'privacy.html"' + ext + ' style="color:var(--accent)">Privacy</a> · <a href="' + base + 'terms.html"' + ext + ' style="color:var(--accent)">Terms</a> · <a href="' + base + 'support.html"' + ext + ' style="color:var(--accent)">Support</a>';
+  }
   function setFoot() {
     var d = state.data, when = d.generated ? new Date(d.generated).toLocaleString([], { month: "short", day: "numeric", hour: "numeric", minute: "2-digit" }) : "";
     var ver = window.GF_VERSION || "dev";
-    $("#foot").innerHTML = "Data checked " + when + " · no ads, no tracking · " + (PUBLIC ? '<a href="./privacy.html" style="color:inherit">Privacy</a>' : "on-device only") + ' · <span style="opacity:.6">' + ver + "</span>";
+    $("#foot").innerHTML = "Data checked " + when + " · no ads, no tracking · " + (PUBLIC ? legalLinks() : "on-device only") + ' · <span style="opacity:.6">' + ver + "</span>";
     staleBanner();
   }
 
@@ -581,8 +602,8 @@
   }
   function teamRow(t, league) {
     var r = el("div", "t");
-    if (PUBLIC) { r.appendChild(teamBadge(t)); }
-    else if (t && t.logo) { var i = el("img"); i.src = t.logo; i.alt = ""; i.loading = "lazy"; r.appendChild(i); }
+    // Never show league/team logos (trademarks, third-party CDN): a team-colored abbreviation badge.
+    r.appendChild(teamBadge(t));
     r.appendChild(el("span", "n", (t && (t.name || t.short)) || "TBD"));
     if (t && t.id && league) {
       var key = teamKey(league, t.id);
@@ -603,14 +624,18 @@
   }
 
   function card(g, owned) {
-    var c = el("div", "card");
+    var c = el("div", "card" + (liveNow(g) ? " islive" : ""));
+    if (g.home || g.away) {
+      var ca = (g.away && g.away.color) || "#2a313c", ch = (g.home && g.home.color) || "#2a313c";
+      if (/^#[0-9a-f]{6}$/i.test(ca) && /^#[0-9a-f]{6}$/i.test(ch)) c.style.setProperty("--stripe", "linear-gradient(90deg," + ca + " 0 50%," + ch + " 50% 100%)");
+    }
     var meta = el("div", "meta");
     var s = parse(g.start);
     var live = liveNow(g);
-    var time = el("span", null, live ? "" : (g.start ? fmtTimeG(g) : ""));
+    var time = el("span", "when", live ? "" : (g.start ? whenLabel(g) : ""));
     if (live) {
       meta.appendChild(el("span", "livepill", "LIVE"));           // pulsing pill (CSS)
-      meta.appendChild(el("span", "livestate", GFLive.liveLine(g)));
+      var ll = GFLive.liveLine(g); if (ll && !/^live$/i.test(ll.trim())) meta.appendChild(el("span", "livestate", ll));
     }
     else if (g.status === "post") meta.appendChild(el("span", "finalpill", g.status_detail || "Final"));
     else meta.appendChild(time);   // scheduled (or a stale "in" game past its window -> just its time)
@@ -664,8 +689,19 @@
       }
       var a = el(url ? "a" : "span", "opt watchmain c-" + color + (big ? " big" : ""));
       if (url) { a.href = url; a.onclick = function (e) { e.preventDefault(); handleWatchTap(app, url); }; }
-      a.appendChild(document.createTextNode(label));
-      if (sub) a.appendChild(el("small", null, sub));
+      if (big) {
+        // Two-line primary button: network tag + the exact app in plain words.
+        a.appendChild(el("span", "wm-net", r.w.name));
+        var mainT = el("span", "wm-main");
+        var noApp = !app && !r.w.free_ota;   // cable-only channel (e.g. Golf Channel): say so plainly
+        mainT.appendChild(el("span", "wm-l1", app ? ("Watch in the " + svcName(app) + " app") : (r.w.free_ota ? "Free with a TV antenna" : "Cable, satellite or a live-TV app")));
+        if (noApp) mainT.appendChild(el("span", "wm-l2", "no standalone app — see live-TV options below"));
+        else if (sub) mainT.appendChild(el("span", "wm-l2", sub));
+        a.appendChild(mainT);
+      } else {
+        a.appendChild(document.createTextNode(label.replace(/^📺 /, "")));
+        if (sub) a.appendChild(el("small", null, sub));
+      }
       return a;
     }
     // Regional vs national (NFL): a CBS/FOX Sunday-afternoon game only streams YOUR market's game in
@@ -691,15 +727,16 @@
     if (isReg) {
       shown["sundayticket"] = 1;
       var stweb = safeUrl(svcWeb("sundayticket") || "https://tv.youtube.com/learn/nflsundayticket/");
-      var st = el(stweb ? "a" : "span", "opt watchmain c-orange");
+      var st = el(stweb ? "a" : "span", "opt watchmain big alt c-orange");
       if (stweb) { st.href = stweb; st.onclick = function (e) { e.preventDefault(); handleWatchTap("sundayticket", stweb); }; }
-      st.appendChild(document.createTextNode("📡 Out of your market? → NFL Sunday Ticket"));
-      st.appendChild(el("small", null, "YouTube TV"));
+      st.appendChild(el("span", "wm-net", "YouTube TV"));
+      var stm = el("span", "wm-main"); stm.appendChild(el("span", "wm-l1", "Out of market? Sunday Ticket")); stm.appendChild(el("span", "wm-l2", "NFL Sunday Ticket carries every Sunday game"));
+      st.appendChild(stm);
       opts.appendChild(st);
     }
     // If the top network is also free over the air (we named its stream app above), say so.
     var t0 = ranked[0];
-    if (t0 && t0.w && t0.w.free_ota && firstStream(t0.w.apps)) opts.appendChild(el("div", "freenote", "✅ Also free on " + t0.w.name + " with a TV antenna (if it's the game in your area)"));
+    if (t0 && t0.w && t0.w.free_ota && firstStream(t0.w.apps) && !/antenna/i.test(why.text || "")) opts.appendChild(el("div", "freenote", "✅ Also free on " + t0.w.name + " with a TV antenna (if it's the game in your area)"));
     // Any OTHER apps these networks carry (deduped), as smaller tappable links.
     ranked.forEach(function (r) {
       if (r.tba) return;
@@ -733,6 +770,7 @@
       c.appendChild(line);
     }
 
+    /*BETS:BEGIN*/
     // Your bets on this game (organizer link; only if the user has any)
     var mybets = BETS ? betsForGame(g.id) : [];
     if (mybets.length) {
@@ -740,6 +778,7 @@
       bl.onclick = function () { state.view = "bets"; state.focus = null; syncSeg(); render(); };
       c.appendChild(bl);
     }
+    /*BETS:END*/
 
     var more = el("button", "more", "Details & sources");
     var det = null;
@@ -978,10 +1017,11 @@
   }
   function esc(s) { return String(s == null ? "" : s).replace(/[&<>"]/g, function (m) { return ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[m]; }); }
   // Only ever open absolute http(s) links. Blocks javascript:/data:/other schemes that could sneak
-  // in through schedule data, a bet link, or a listen/game URL. Returns "" when not safe.
+  // in through schedule data or a listen/game URL. Returns "" when not safe.
   function safeUrl(u) { u = String(u == null ? "" : u).trim(); return /^https?:\/\//i.test(u) ? u : ""; }
 
   // ---- settings
+  window.GFOpenSettings = function () { openSettings(); };
   function openSettings() { var dlg = $("#settings"); if (!dlg.open) dlg.showModal(); }
   function buildSettings() {
     var box = $("#svcList"); box.innerHTML = "";
@@ -1002,13 +1042,16 @@
     buildFollowedTeams();
     $("#teamQ").addEventListener("input", teamSearch);
     var pb = $("#privacyBox");
-    if (pb) pb.innerHTML = "Everything you pick — your services, teams, city and any bets — stays on this device only. No ads, no tracking, no account." + (PUBLIC ? ' <a href="./privacy.html" style="color:var(--accent)">Privacy policy</a>' : "");
+    if (pb) pb.innerHTML = "Everything you pick — your services, teams and city — stays on this device only. No ads, no tracking, no account. " +
+      "Not affiliated with, endorsed by, or sponsored by any league, team, network or streaming service; their names are used only to tell you where a game airs." +
+      ' ' + legalLinks();
     var rb = $("#resetBtn");
     if (rb && !rb._wired) {
       rb._wired = 1;
       rb.onclick = function () {
-        if (!confirm("Clear everything on this device — your services, teams, city and saved bets? This can't be undone.")) return;
-        try { Object.keys(localStorage).forEach(function (k) { if (k.indexOf("gf_") === 0) localStorage.removeItem(k); }); } catch (e) {}
+        if (!confirm("Clear your services, teams and city on this device? This can't be undone.")) return;
+        // Keep the trial/purchase records (gf_trial_start, gf_unlocked): resetting settings must not restart the free trial.
+        try { Object.keys(localStorage).forEach(function (k) { if (k.indexOf("gf_") === 0 && k !== "gf_trial_start" && k !== "gf_unlocked") localStorage.removeItem(k); }); } catch (e) {}
         location.reload();
       };
     }
@@ -1153,7 +1196,8 @@
     return true;
   }
   // Native (Capacitor) builds serve locally and don't need/benefit from a service worker — skip it.
-  if (!window.GF_NATIVE && "serviceWorker" in navigator) {
+  if (window.GF_DEV_NOSW && "serviceWorker" in navigator) { navigator.serviceWorker.getRegistrations().then(function (rs) { rs.forEach(function (r) { r.update(); }); }); }
+  if (!window.GF_NATIVE && !window.GF_DEV_NOSW && "serviceWorker" in navigator) {
     try { if (sessionStorage.getItem("gf_updated")) { sessionStorage.removeItem("gf_updated"); setTimeout(updatedToast, 400); } } catch (e) {}
     var swReg = null, pendingSwap = false, reloading = false;
     var hadController = !!navigator.serviceWorker.controller;   // false on a first visit

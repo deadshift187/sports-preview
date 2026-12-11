@@ -13,25 +13,19 @@
 <link rel="manifest" href="manifest.json">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="icon.svg">
-<link rel="stylesheet" href="app.css?22fb5513a1">
-<script src="config.js?22fb5513a1"></script>
+<link rel="stylesheet" href="app.css?c187a01d3b">
+<script src="config.js?c187a01d3b"></script>
 </head>
 <body>
 <header class="top">
   <div class="row">
-    <h1 id="appName">Game Finder</h1>
-    <button id="mineBtn" class="pill" aria-pressed="false">My stuff</button>
-    <button id="setBtn" class="pill">Setup</button>
+    <div class="brand"><span class="brandmark" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M10 8.5v15l12-7.5z" fill="currentColor"/><circle cx="10" cy="16" r="2.6" fill="#ff5a4e"/></svg></span><h1 id="appName">Game Finder</h1></div>
+    <button id="mineBtn" class="pill" aria-pressed="false">My teams</button>
+    <button id="setBtn" class="iconbtn" aria-label="Settings"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M19.4 13a7.5 7.5 0 0 0 0-2l2-1.6-2-3.4-2.4 1a7.6 7.6 0 0 0-1.7-1L15 3.5h-4l-.4 2.5a7.6 7.6 0 0 0-1.7 1l-2.4-1-2 3.4L6.6 11a7.5 7.5 0 0 0 0 2l-2 1.6 2 3.4 2.4-1c.5.4 1.1.7 1.7 1l.4 2.5h4l.4-2.5c.6-.3 1.2-.6 1.7-1l2.4 1 2-3.4zM13 15.5a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7z" transform="translate(-1 0)"/></svg></button>
   </div>
-  <input id="q" type="search" aria-label="Search games, teams, leagues or services" placeholder="Search: Arsenal, UFC, Dodgers, ESPN" autocomplete="off">
-  <nav id="views" class="seg" role="tablist" aria-label="Game views">
-    <button data-v="foryou">For You</button>
-    <button data-v="live">Live</button>
-    <button data-v="today">Today</button>
-    <button data-v="weekend">Weekend</button>
-    <button data-v="week">Week</button>
-    <button data-v="bets">My Bets</button>
-  </nav>
+  <div class="searchwrap"><svg class="searchico" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M10.5 3a7.5 7.5 0 0 1 6 12l4.3 4.3-1.5 1.5-4.3-4.3A7.5 7.5 0 1 1 10.5 3zm0 2a5.5 5.5 0 1 0 0 11 5.5 5.5 0 0 0 0-11z"/></svg><input id="q" type="search" aria-label="Search games, teams, leagues or services" placeholder="Search a team, league or channel" autocomplete="off"></div>
+</header>
+<div class="subhead">
   <div id="favbar" class="chips"></div>
   <div id="tzbanner" hidden></div>
   <div id="stalebanner" hidden></div>
@@ -39,43 +33,52 @@
   <div class="legend">
     <span class="lgi"><i class="dot green"></i>Free</span>
     <span class="lgi"><i class="dot gold"></i>You have it</span>
-    <span class="lgi"><i class="dot orange"></i>Pay / download</span>
+    <span class="lgi"><i class="dot orange"></i>Needs a subscription</span>
   </div>
-</header>
+</div>
 <main id="list"></main>
 <footer class="foot" id="foot"></footer>
+<nav id="views" class="tabbar" role="tablist" aria-label="Game views">
+  <button data-v="foryou"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 17.3l-6.2 3.7 1.6-7L2 9.3l7.1-.6L12 2l2.9 6.7 7.1.6-5.4 4.7 1.6 7z"/></svg><span>For You</span></button>
+  <button data-v="live"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3.2" fill="currentColor"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M7.8 7.8a6 6 0 0 0 0 8.4M16.2 7.8a6 6 0 0 1 0 8.4M4.9 4.9a10 10 0 0 0 0 14.2M19.1 4.9a10 10 0 0 1 0 14.2"/></svg><span>Live</span></button>
+  <button data-v="today"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M7 2h2v2h6V2h2v2h3v17H4V4h3zm-1 7v10h12V9zm2 2h4v4H8z"/></svg><span>Today</span></button>
+  <button data-v="weekend"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M3 5h18v12H3zm2 2v8h14V7zM8 19h8v2H8z"/></svg><span>Weekend</span></button>
+  <button data-v="week"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 4h16v16H4zm2 2v3h12V6zm0 5v7h3v-7zm5 0v7h2v-7zm4 0v7h3v-7z"/></svg><span>Week</span></button>
+  <!--BETS:BEGIN--><button data-v="bets"><span>My Bets</span></button><!--BETS:END-->
+</nav>
 
 <dialog id="settings">
   <div class="sheet">
     <div class="sheethead"><h2>Your setup</h2><button class="pill" id="doneBtn">Done</button></div>
     <p class="muted" id="welcome" hidden>Tick the services you pay for. Games you can watch come first, opened in the network's own app.</p>
-    <h3>Your city &amp; time zone</h3>
-    <div class="muted" id="tzCurrent"></div>
-    <input id="cityQ" type="search" aria-label="Search for your city" placeholder="Search a city (any city worldwide)" autocomplete="off">
-    <div id="cityResults" class="chips wrap"></div>
-    <label class="checks" style="display:block"><label style="display:flex;gap:8px;align-items:center;font-size:14px;padding:6px 0"><input type="checkbox" id="useLoc"> <span>Use my location (follow my device while traveling)</span></label></label>
-    <div class="muted" id="useLocNote">Off by default. When on, times follow your device's time zone. Nothing is sent anywhere — it stays on this device.</div>
-    <h3>When you tap a game</h3>
-    <div class="openpick" id="openDefault"></div>
-    <div id="openOverrides"></div>
     <h3>Services you have</h3>
     <div id="svcList" class="checks"></div>
-    <h3>Follow sports</h3>
-    <div id="followGroups" class="chips wrap"></div>
-    <h3>Follow leagues</h3>
-    <div id="followLeagues" class="chips wrap"></div>
     <h3>Follow teams</h3>
     <input id="teamQ" type="search" aria-label="Find a team to follow" placeholder="Find a team" autocomplete="off">
     <div id="teamResults" class="chips wrap"></div>
     <div id="followTeams" class="chips wrap"></div>
+    <h3>Follow sports</h3>
+    <div id="followGroups" class="chips wrap"></div>
+    <h3>Follow leagues</h3>
+    <div id="followLeagues" class="chips wrap"></div>
+    <h3>Your city &amp; time zone</h3>
+    <div class="muted" id="tzCurrent"></div>
+    <input id="cityQ" type="search" aria-label="Search for your city" placeholder="Search a city (any city worldwide)" autocomplete="off">
+    <div id="cityResults" class="chips wrap"></div>
+    <label class="checks" style="display:block"><label style="display:flex;gap:8px;align-items:center;font-size:14px;padding:6px 0"><input type="checkbox" id="useLoc"> <span>Follow my phone's time zone when I travel</span></label></label>
+    <div class="muted" id="useLocNote">Off by default. Uses only your phone's time-zone setting, never your location. Nothing leaves this device.</div>
+    <h3>When you tap a game</h3>
+    <div class="openpick" id="openDefault"></div>
+    <div id="openOverrides"></div>
     <h3>Privacy &amp; data</h3>
     <div id="privacyBox" class="muted"></div>
     <button id="resetBtn" class="pill ghost">Reset app &amp; clear my data</button>
   </div>
 </dialog>
-<script>window.GF_PUBLIC=true;window.GF_VERSION="v2026.12.11-22fb55";</script>
-<script src="rank.js?22fb5513a1"></script>
-<script src="live.js?22fb5513a1"></script>
-<script src="app.js?22fb5513a1"></script>
+<script>window.GF_PUBLIC=true;window.GF_VERSION="v2026.12.11-c187a0";</script>
+<script src="rank.js?c187a01d3b"></script>
+<script src="live.js?c187a01d3b"></script>
+<script src="app.js?c187a01d3b"></script>
+<script src="paywall.js"></script>
 </body>
 </html>
