@@ -81,3 +81,5 @@ html, body { margin: 0; height: 100%; background: var(--bg); color: var(--text);
 .game .when .lv { animation: tvpulse 1.4s infinite; }
 .game .when .lvstate { display: block; color: var(--live); font-size: 18px; font-weight: 600; margin-top: 4px; }
 @keyframes tvpulse { 0%,100% { opacity: 1; } 50% { opacity: .4; } }
+
+.exclnote { background: rgba(240,168,75,.12); border: 1px solid rgba(240,168,75,.4); color: #f0a84b; border-radius: 10px; padding: 14px 18px; margin: 0 0 14px; font-size: 24px; line-height: 1.3; }

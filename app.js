@@ -146,10 +146,13 @@
   }
   function nflNational(g, net) {
     if (g.league !== "nfl") return false;
-    if (/\b(NBC|Peacock|ESPN|ABC|Prime|Amazon|NFL Net|NFL Network|Netflix)\b/i.test(net || "")) return true;
+    if (/\b(NBC|Peacock|ESPN|ABC|NFL Net|NFL Network)\b/i.test(net || "")) return true;
     if (/^(CBS|FOX)$/i.test(net || "")) return !nflRegional(g, net);   // CBS/FOX outside the Sunday windows = national/special
     return false;
   }
+  // NFL streaming EXCLUSIVES (Prime TNF, Netflix games): NOT on cable or broadcast nationally — only the
+  // one streaming service (+ NFL+ primetime on phone, + free local TV in the two teams' home markets).
+  function nflExclusive(g, net) { return g.league === "nfl" && /\b(Prime|Amazon|Netflix)\b/i.test(net || ""); }
   // Readable short team label for compact spots (ticker): short name beats a cryptic college abbr
   // like "TOW"/"AMER". Falls back to name, then abbr.
   function tkName(t) { if (!t) return "?"; return String(t.short || t.name || t.abbr || "?").slice(0, 11); }
@@ -669,13 +672,21 @@
     // Paramount+/Fox One, so warn and offer Sunday Ticket. (Per-market accuracy needs the weekly DMA
     // maps - a follow-up; until then every regional game is treated as "market unknown".)
     var topNet = (ranked[0] && ranked[0].w) ? ranked[0].w.name : "";
-    var isReg = ranked[0] && nflRegional(g, topNet), isNatl = ranked[0] && nflNational(g, topNet);
-    if (isReg) opts.appendChild(el("div", "warnline", "⚠️ Regional game — your local " + topNet + " may show a DIFFERENT game in your area. " + topNet + "'s app only streams the one game picked for your market."));
+    var isExcl = ranked[0] && nflExclusive(g, topNet);
+    var isReg = !isExcl && ranked[0] && nflRegional(g, topNet);
+    var isNatl = !isExcl && ranked[0] && nflNational(g, topNet);
+    if (isExcl) {
+      var exTag = /Prime|Amazon/i.test(topNet) ? "Thursday Night Football" : (/Netflix/i.test(topNet) ? "NFL on Netflix" : "streaming exclusive");
+      opts.appendChild(el("div", "warnline", "🔒 Only on " + topNet + " (" + exTag + "). This game is NOT on cable, satellite, or your other services."));
+    }
+    else if (isReg) opts.appendChild(el("div", "warnline", "⚠️ Regional game — your local " + topNet + " may show a DIFFERENT game in your area. " + topNet + "'s app only streams the one game picked for your market."));
     else if (isNatl) opts.appendChild(el("div", "freenote", "✅ National game — on everywhere."));
     ranked.forEach(function (r, i) {
       if (!r.tba && r.cat === "pay" && i > 0) ensureDivider();
       opts.appendChild(netBtn(r, i === 0));
     });
+    // Exclusive: the only other legit routes are NFL+ (primetime, phone) and free local TV in-market.
+    if (isExcl) opts.appendChild(el("div", "freenote", "Also: NFL+ (primetime, on your phone) · free on local broadcast TV only in the two teams' home markets."));
     // Regional: always offer NFL Sunday Ticket (YouTube TV) - the only way to watch an out-of-market game.
     if (isReg) {
       shown["sundayticket"] = 1;

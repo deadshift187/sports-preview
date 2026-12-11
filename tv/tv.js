@@ -192,6 +192,9 @@
   // Live for DISPLAY - a game stuck "in" long after it ended is stale data, not live (see live.js).
   function liveNow(g) { return (window.GFLive && GFLive.isLive) ? GFLive.isLive(g) : g.status === "in"; }
   var FREE_SVC = { antenna: 1, tubi: 1, pluto: 1, rokuchannel: 1, roku: 1, fandango: 1, youtube: 1, nwslplus: 1, freevee: 1, vix: 1, kanopy: 1 };
+  function etHour(iso) { try { var f = new Intl.DateTimeFormat("en-US", { timeZone: "America/New_York", weekday: "short", hour: "numeric", hour12: false }); var o = {}; f.formatToParts(new Date(iso)).forEach(function (p) { o[p.type] = p.value; }); return { wd: o.weekday, hr: parseInt(o.hour, 10) }; } catch (e) { return {}; } }
+  function nflExclusive(g, net) { return g.league === "nfl" && /\b(Prime|Amazon|Netflix)\b/i.test(net || ""); }
+  function nflRegional(g, net) { if (g.league !== "nfl" || !/^(CBS|FOX)$/i.test(net || "")) return false; var p = etHour(g.start); return p.wd === "Sun" && p.hr >= 11 && p.hr < 19; }
   // Fan-priority by sport so football leads on NFL days, then the big leagues, college hoops, then golf/niche.
   var SPORT_PRI = { nfl: 0, nba: 10, cfb: 11, mlb: 20, nhl: 21, epl: 30, mls: 31, laliga: 32, seriea: 33, bundesliga: 34, ligue1: 35, ucl: 36, uel: 37, uecl: 37, "liga-mx": 38, ligamx: 38, efl: 39, mcbb: 50, wcbb: 51, wnba: 52 };
   function sportPri(g) {
@@ -402,6 +405,13 @@
     var why = GFRank.whyLine(g, owned, state.svc);
     var sw = $("#sheetWhy"); sw.textContent = why.text; sw.className = why.tone;
     var box = $("#watchOpts"); box.innerHTML = ""; curOpts = [];
+    var topNet = (ranked[0] && ranked[0].w) ? ranked[0].w.name : "";
+    if (ranked[0] && nflExclusive(g, topNet)) {
+      var exTag = /Prime|Amazon/i.test(topNet) ? "Thursday Night Football" : "NFL on Netflix";
+      box.appendChild(el("div", "exclnote", "🔒 Only on " + topNet + " (" + exTag + ") — not on cable or your other services. Also NFL+ (phone) · free on local TV in the two teams' markets only."));
+    } else if (ranked[0] && nflRegional(g, topNet)) {
+      box.appendChild(el("div", "exclnote", "⚠️ Regional game — your local " + topNet + " may show a different game; its app only streams your market's game."));
+    }
     var dividerPut = false, shown = {};
     function pushDivider() { if (!dividerPut && curOpts.length) { box.appendChild(el("div", "divider", "Stream / pay")); dividerPut = true; } }
     // A navigable row for one service app (the network's own stream, a pay app, a live-TV bundle).
