@@ -15,7 +15,7 @@
   var ON = window.GF_PAYWALL === true || /[?&]paywall=1/.test(location.search);
   var DAYS = window.GF_TRIAL_DAYS || 7;
   var KEY_START = "gf_trial_start", KEY_OWNED = "gf_unlocked";
-  var FALLBACK_PRICE = window.GF_PRICE_LABEL || "$2.99";
+  var FALLBACK_PRICE = window.GF_PRICE_LABEL || "$4.99";
   var trialStartMs = null;   // resolved start (store or local); null = trial not started
 
   function S() { return window.GFStore || null; }

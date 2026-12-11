@@ -39,7 +39,39 @@
   var SVC = [];
 
 
-  fetch(DATA, { cache: "no-store" }).then(function (r) { return r.json(); }).then(function (d) {
+  // Data: the live copy from our server (GF_DATA_BASE, set at build time) when reachable, else the
+  // copy bundled in the app. Whichever is newer wins, so an offline first open still works.
+  function getJSON(url, ms) {
+    var ctrl = window.AbortController ? new AbortController() : null;
+    var t = ctrl ? setTimeout(function () { ctrl.abort(); }, ms || 8000) : null;
+    return fetch(url, { cache: "no-store", signal: ctrl ? ctrl.signal : undefined })
+      .then(function (r) { if (t) clearTimeout(t); if (!r.ok) throw new Error(r.status); return r.json(); });
+  }
+  function loadData() {
+    var remote = window.GF_DATA_BASE ? getJSON(window.GF_DATA_BASE.replace(/\/?$/, "/") + "games.json", 8000).catch(function () { return null; }) : Promise.resolve(null);
+    var local = getJSON(DATA, 8000).catch(function () { return null; });
+    return Promise.all([remote, local]).then(function (r) {
+      var a = r[0], b = r[1];
+      if (a && b) return (a.generated || "") >= (b.generated || "") ? a : b;
+      if (a || b) return a || b;
+      throw new Error("no data");
+    });
+  }
+  // Coming back to the app after a while: quietly pull the newest data.
+  var lastLoad = Date.now();
+  document.addEventListener("visibilitychange", function () {
+    if (document.hidden || !state.data || Date.now() - lastLoad < 15 * 60 * 1000) return;
+    lastLoad = Date.now();
+    loadData().then(function (d) {
+      if ((d.generated || "") > (state.data.generated || "")) {
+        state.data = d; SVC = d.services || [];
+        if (window.GF_NATIVE) window.__GF_GAMES__ = d.games;
+        render();
+      }
+    }).catch(function () {});
+  });
+
+  loadData().then(function (d) {
     state.data = d; SVC = d.services || [];
     if (window.GF_NATIVE) window.__GF_GAMES__ = d.games;   // let native.js schedule game reminders
     buildSettings(); buildGroups(); render();

@@ -462,6 +462,140 @@ def fetch_tsdb(days):
     return list(out.values())
 
 
+# ---------------------------------------------------------------- OUR channel layer
+# Licensed feeds give schedules, not channels. Channels come from three sourced tables:
+#   config/listings/*.json  per-game listings from official announcements (confidence "confirmed")
+#   config/slots.json       fixed TV-deal windows, e.g. Thursday night NFL = Prime Video ("league-deal")
+#   config/local_tv.json    each team's local TV home for the season ("season")
+try:
+    from zoneinfo import ZoneInfo
+    _ET = ZoneInfo("America/New_York")
+except Exception:   # Windows without tzdata: fixed offset (EST) is close enough for day/slot matching
+    _ET = dt.timezone(dt.timedelta(hours=-5))
+_WD = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"]
+
+
+def et_parts(iso):
+    try:
+        t = dt.datetime.fromisoformat((iso or "").replace("Z", "+00:00")).astimezone(_ET)
+        return t.strftime("%Y-%m-%d"), _WD[t.weekday()], t.strftime("%H:%M")
+    except Exception:
+        return "", "", ""
+
+
+def _tkey(name):
+    n = re.sub(r"[^a-z0-9 ]+", "", (name or "").lower()).strip()
+    return n
+
+
+def _same_team(a, b):
+    a, b = _tkey(a), _tkey(b)
+    if not a or not b:
+        return False
+    if a == b or a in b or b in a:
+        return True
+    return a.split()[-1] == b.split()[-1] and a.split()[0] == b.split()[0]
+
+
+def load_layer():
+    listings = []
+    for path in sorted(glob.glob(os.path.join(CFG, "listings", "*.json"))):
+        d = load(path, {}) or {}
+        for x in d.get("games", []):
+            if x.get("league") and x.get("date") and x.get("channels") and x.get("source"):
+                listings.append(x)
+    slots = (load(os.path.join(CFG, "slots.json"), {}) or {}).get("rules", [])
+    local = load(os.path.join(CFG, "local_tv.json"), {}) or {}
+    return {"listings": listings, "slots": slots, "local": local}
+
+
+def _layer_row(name, confidence, source, why, market="national", extra=None):
+    ch = classify_channel(name)
+    row = {"name": (ch.get("label") if ch else None) or name, "feed_name": name,
+           "kind": "stream" if ch and ch.get("stream_only") else "tv", "market": market, "lang": "en",
+           "apps": split_services(ch)[0], "bundles": split_services(ch)[1],
+           "free_ota": bool(ch and ch.get("free_ota")), "free": bool(ch and ch.get("free")),
+           "needs_account": bool(ch and ch.get("needs_account")), "free_evidence": (ch or {}).get("free_evidence", ""),
+           "source": source or "", "confidence": confidence, "checked": CHECKED, "why": why}
+    if extra:
+        row.update(extra)
+    return row
+
+
+LAYER = None
+
+
+def apply_layer(g, layer, watch):
+    """Append our channel rows to watch (list of rows). Returns True if a national listing/slot matched."""
+    if not layer:
+        return False
+    day, wd, hm = et_parts(g.get("start"))
+    have = {w["name"].lower() for w in watch}
+    national = False
+    home, away = (g.get("home") or {}).get("name", ""), (g.get("away") or {}).get("name", "")
+    # 1) per-game listing
+    for x in layer["listings"]:
+        if x["league"] != g["league"]:
+            continue
+        if x["date"] != day and not (g.get("time_tbd") and x["date"][:7] == day[:7] and abs(int(x["date"][8:]) - int(day[8:] or 0)) <= 1):
+            continue
+        if not ((_same_team(x.get("home"), home) and _same_team(x.get("away"), away)) or
+                (_same_team(x.get("home"), away) and _same_team(x.get("away"), home))):
+            continue
+        reg = x.get("scope") == "regional"
+        for c in x["channels"]:
+            r = _layer_row(c, "confirmed", x["source"], ("Regional: " + x["regions"]) if reg and x.get("regions") else "",
+                           market="regional" if reg else "national")
+            if r["name"].lower() not in have:
+                watch.append(r); have.add(r["name"].lower())
+        national = national or not reg
+        break
+    if any(w["confidence"] == "confirmed" for w in watch):
+        return national
+    # 2) fixed TV-deal windows
+    for r in layer["slots"]:
+        if r.get("league") != g["league"] or (r.get("wd") and wd not in r["wd"]):
+            continue
+        if hm and not (r.get("from", "00:00") <= hm <= r.get("to", "23:59")):
+            continue
+        if g.get("time_tbd") and r.get("needs_time", True):
+            continue
+        for c in r["channels"]:
+            row = _layer_row(c, r.get("confidence", "league-deal"), r.get("source"), r.get("why", ""))
+            row["free"] = row["free_ota"] = False   # inferred from a TV deal, never shown as confirmed-free
+            if row["name"].lower() not in have:
+                watch.append(row); have.add(row["name"].lower())
+        national = national or r.get("national", True)
+        break
+    return national
+
+
+def add_local_tv(g, layer, watch):
+    """Each team's local TV home (season table) - shown as 'in that team's area'."""
+    tbl = (layer or {}).get("local", {}).get(g["league"]) or {}
+    if not tbl:
+        return
+    have = {w["name"].lower() for w in watch}
+    for side in ("away", "home"):
+        t = g.get(side) or {}
+        e = tbl.get(t.get("name", ""))
+        if not e:
+            for k, v in tbl.items():
+                if _same_team(k, t.get("name")):
+                    e = v; break
+        if not e or not e.get("tv") or e.get("verified") is False:
+            continue
+        nm = t.get("short") or t.get("name")
+        r = _layer_row(e["tv"], "season", e.get("source"), "Local TV for " + nm + " fans" +
+                       (" (" + e["market_note"] + ")" if e.get("market_note") else " (in their home area)"),
+                       market="local", extra={"team": nm, "stream_app": e.get("stream_app", ""), "stream_url": e.get("stream_url", "")})
+        r["free"] = False
+        r["free_ota"] = bool(e.get("ota"))  # stripped later unless confirmed; kept as a hint field
+        r["ota_hint"] = bool(e.get("ota"))
+        if r["name"].lower() not in have:
+            watch.append(r); have.add(r["name"].lower())
+
+
 # ---------------------------------------------------------------- watch listings
 def build_watch(g, rights):
     watch = []
@@ -499,6 +633,9 @@ def build_watch(g, rights):
             "confidence": "confirmed",
             "checked": CHECKED,
         })
+    national = apply_layer(g, LAYER, watch)
+    if not national and not any(w.get("market") == "national" and w["confidence"] == "confirmed" for w in watch):
+        add_local_tv(g, LAYER, watch)
     # League-wide deals: only auto-add when the deal covers ALL matches (sourced in rights.json).
     lr = rights.get(g["league"]) or {}
     have = {w["name"].lower() for w in watch}
@@ -560,6 +697,7 @@ def station_link(st):
 
 def build_listen(g, radio):
     by_team, league_audio, rules = radio
+    by_name = {(k[0], (v.get("team") or "").lower()): v for k, v in by_team.items()}
     listen = []
     # 1) per-game radio from the feed (ESPN lists radio for some MLB games)
     for b in [b for b in g.get("_radio", [])]:
@@ -567,9 +705,12 @@ def build_listen(g, radio):
     # 2) team flagships
     for side in ("away", "home"):
         t = g.get(side)
-        if not t or not t.get("id"):
+        if not t or not (t.get("id") or t.get("name")):
             continue
-        entry = by_team.get((g["league"], t["id"]))
+        # ESPN-sourced games carry the ESPN team id; licensed (TheSportsDB) games carry idESPN as
+        # espn_id when TheSportsDB has it, else we match on the full team name.
+        entry = (by_team.get((g["league"], t.get("espn_id") or t.get("id") or ""))
+                 or by_name.get((g["league"], (t.get("name") or "").lower())))
         if not entry:
             continue
         for st in entry.get("stations", []):
@@ -712,7 +853,7 @@ def main():
 
 def _run(soon):
     leagues = load(os.path.join(CFG, "leagues.json"))["leagues"]
-    out_path = os.path.join(DATA, "games.json")
+    out_path = os.environ.get("GF_OUT") or os.path.join(DATA, "games.json")   # GF_OUT = test run, leaves live data alone
     prev = load(out_path, {}) or {}
 
     today = NOW.astimezone(dt.timezone(dt.timedelta(hours=-8))).date()  # Pacific-ish day boundary
@@ -796,6 +937,10 @@ def _run(soon):
             log(f"  source failures {sorted(SRC_FAILED)}; carried over {len(kept2)} scorepanel/TSDB games")
     rights = load_rights()
     radio = load_radio()
+    global LAYER
+    LAYER = load_layer()
+    log(f"  channel layer: {len(LAYER['listings'])} listings, {len(LAYER['slots'])} slot rules, "
+        f"{sum(len(v) for k, v in LAYER['local'].items() if isinstance(v, dict) and not k.startswith('_'))} local-TV teams")
     for g in games:
         if g.get("stale"):
             continue
@@ -858,6 +1003,9 @@ def _run(soon):
     cov = coverage(games)
     save(out_path, {"generated": CHECKED, "mode": "soon" if soon else "full", "days": days, "count": len(games),
                     "ai_applied": n_ai, "services": SERVICES.get("services", []), "games": games})
+    if os.environ.get("GF_OUT"):
+        log(f"  test run: wrote {len(games)} games to {out_path}")
+        return
     save(os.path.join(DATA, "coverage.json"), {"generated": CHECKED, "leagues": cov})
     # gaps = games the AI step should look at (no confirmed US watch option, or no radio)
     gaps = [{"id": g["id"], "league": g["league_name"], "name": g["name"], "start": g["start"],

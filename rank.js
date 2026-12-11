@@ -15,7 +15,7 @@
 // Colors: free = green, have = gold, pay = orange.
 (function (root) {
   var BUNDLES = ["youtubetv", "fubo", "hululive", "sling", "directv", "cable"];
-  var CONF = { "confirmed": 0, "league-deal": 1, "unverified": 2 };
+  var CONF = { "confirmed": 0, "league-deal": 1, "season": 2, "unverified": 3 };
   var CAT = { "free": 0, "have": 1, "pay": 2 };
   var COLOR = { "free": "green", "have": "gold", "pay": "orange" };
 
