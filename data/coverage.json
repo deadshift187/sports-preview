@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T07:02:01Z",
+ "generated": "2026-12-11T07:32:01Z",
  "leagues": {
   "Quaid-e-Azam Trophy Gold 2026/27": {
    "group": "Cricket",
@@ -202,7 +202,7 @@
   "European Womens Handball Championship": {
    "group": "Other",
    "league": "tsdb:european-womens-handball-championship",
-   "games": 1,
+   "games": 4,
    "watch_confirmed": 0,
    "watch_any": 0,
    "listen_any": 0,
