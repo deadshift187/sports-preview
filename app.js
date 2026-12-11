@@ -1152,7 +1152,8 @@
     var a = document.activeElement; if (a && (a.tagName === "INPUT" || a.tagName === "TEXTAREA" || a.isContentEditable)) return false;
     return true;
   }
-  if ("serviceWorker" in navigator) {
+  // Native (Capacitor) builds serve locally and don't need/benefit from a service worker — skip it.
+  if (!window.GF_NATIVE && "serviceWorker" in navigator) {
     try { if (sessionStorage.getItem("gf_updated")) { sessionStorage.removeItem("gf_updated"); setTimeout(updatedToast, 400); } } catch (e) {}
     var swReg = null, pendingSwap = false, reloading = false;
     var hadController = !!navigator.serviceWorker.controller;   // false on a first visit
