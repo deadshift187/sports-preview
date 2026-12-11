@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T15:02:01Z",
+ "generated": "2026-12-11T15:32:01Z",
  "leagues": {
   "New Zealand tour of Australia 2026/27": {
    "group": "Cricket",
@@ -275,7 +275,7 @@
    "group": "Basketball",
    "league": "mcbb",
    "games": 348,
-   "watch_confirmed": 338,
+   "watch_confirmed": 339,
    "watch_any": 348,
    "listen_any": 25,
    "listen_team": 25
