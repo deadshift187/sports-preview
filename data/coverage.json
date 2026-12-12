@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T08:32:02Z",
+ "generated": "2026-12-12T09:02:02Z",
  "leagues": {
   "New Zealand tour of Australia 2026/27": {
    "group": "Cricket",
@@ -55,15 +55,6 @@
    "listen_any": 0,
    "listen_team": 0
   },
-  "AEW": {
-   "group": "Fights",
-   "league": "tsdb:aew",
-   "games": 4,
-   "watch_confirmed": 0,
-   "watch_any": 0,
-   "listen_any": 0,
-   "listen_team": 0
-  },
   "DP World Tour": {
    "group": "Golf",
    "league": "dpwt",
@@ -95,60 +86,6 @@
    "group": "Cricket",
    "league": "england-lions-tour-of-south-africa-2026-27",
    "games": 2,
-   "watch_confirmed": 0,
-   "watch_any": 0,
-   "listen_any": 0,
-   "listen_team": 0
-  },
-  "NJPW": {
-   "group": "Fights",
-   "league": "tsdb:njpw",
-   "games": 2,
-   "watch_confirmed": 0,
-   "watch_any": 0,
-   "listen_any": 0,
-   "listen_team": 0
-  },
-  "CEV Challenge Cup": {
-   "group": "Other",
-   "league": "tsdb:cev-challenge-cup",
-   "games": 1,
-   "watch_confirmed": 0,
-   "watch_any": 0,
-   "listen_any": 0,
-   "listen_team": 0
-  },
-  "German Handball-Bundesliga": {
-   "group": "Other",
-   "league": "tsdb:german-handball-bundesliga",
-   "games": 7,
-   "watch_confirmed": 0,
-   "watch_any": 0,
-   "listen_any": 0,
-   "listen_team": 0
-  },
-  "Danish Mens Handball League": {
-   "group": "Other",
-   "league": "tsdb:danish-mens-handball-league",
-   "games": 6,
-   "watch_confirmed": 0,
-   "watch_any": 0,
-   "listen_any": 0,
-   "listen_team": 0
-  },
-  "French Ligue A Mens Volleyball": {
-   "group": "Other",
-   "league": "tsdb:french-ligue-a-mens-volleyball",
-   "games": 1,
-   "watch_confirmed": 0,
-   "watch_any": 0,
-   "listen_any": 0,
-   "listen_team": 0
-  },
-  "CEV Champions League": {
-   "group": "Other",
-   "league": "tsdb:cev-champions-league",
-   "games": 1,
    "watch_confirmed": 0,
    "watch_any": 0,
    "listen_any": 0,
@@ -307,10 +244,19 @@
    "listen_any": 30,
    "listen_team": 30
   },
+  "Danish Mens Handball League": {
+   "group": "Other",
+   "league": "tsdb:danish-mens-handball-league",
+   "games": 5,
+   "watch_confirmed": 0,
+   "watch_any": 0,
+   "listen_any": 0,
+   "listen_team": 0
+  },
   "German 1. Bundesliga": {
    "group": "Other",
    "league": "tsdb:german-1-bundesliga",
-   "games": 6,
+   "games": 8,
    "watch_confirmed": 0,
    "watch_any": 0,
    "listen_any": 0,
@@ -320,6 +266,15 @@
    "group": "Other",
    "league": "tsdb:french-lnh-division-1",
    "games": 2,
+   "watch_confirmed": 0,
+   "watch_any": 0,
+   "listen_any": 0,
+   "listen_team": 0
+  },
+  "German Handball-Bundesliga": {
+   "group": "Other",
+   "league": "tsdb:german-handball-bundesliga",
+   "games": 8,
    "watch_confirmed": 0,
    "watch_any": 0,
    "listen_any": 0,
@@ -595,6 +550,24 @@
    "listen_any": 0,
    "listen_team": 0
   },
+  "AEW": {
+   "group": "Fights",
+   "league": "tsdb:aew",
+   "games": 3,
+   "watch_confirmed": 0,
+   "watch_any": 0,
+   "listen_any": 0,
+   "listen_team": 0
+  },
+  "NJPW": {
+   "group": "Fights",
+   "league": "tsdb:njpw",
+   "games": 1,
+   "watch_confirmed": 0,
+   "watch_any": 0,
+   "listen_any": 0,
+   "listen_team": 0
+  },
   "England Under-19s tour of Pakistan 2026/27": {
    "group": "Cricket",
    "league": "england-under-19s-tour-of-pakistan-2026-27",
@@ -652,7 +625,7 @@
   "Polish PlusLiga": {
    "group": "Other",
    "league": "tsdb:polish-plusliga",
-   "games": 5,
+   "games": 6,
    "watch_confirmed": 0,
    "watch_any": 0,
    "listen_any": 0,
