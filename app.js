@@ -103,6 +103,12 @@
   function buildGroups() {
     var groups = ["All"]; var seen = {};
     (state.data.games || []).forEach(function (g) { if (!seen[g.group]) { seen[g.group] = 1; groups.push(g.group); } });
+    // Biggest US sports first, niche last (feed order is just whatever came back first).
+    var ORDER = ["All", "Football", "Basketball", "Baseball", "Hockey", "Soccer", "Fights", "Racing", "Golf", "Tennis"];
+    groups.sort(function (a, b) {
+      var ia = ORDER.indexOf(a), ib = ORDER.indexOf(b);
+      return (ia < 0 ? 99 : ia) - (ib < 0 ? 99 : ib) || (a === "Other") - (b === "Other") || a.localeCompare(b);
+    });
     var box = $("#groups"); box.innerHTML = "";
     groups.forEach(function (gr) {
       var c = el("button", "chip" + (gr === state.group ? " on" : ""), gr);
@@ -796,7 +802,7 @@
 
     // LISTEN — radio is secondary to watch links (per Saint): one small muted line; the full station
     // list lives under "Details & sources". Never render it ahead of the watch options above.
-    if ((g.listen || []).length) {
+    if ((g.listen || []).some(function (l) { return l.confidence !== "unverified"; })) {
       var line = el("div", "listen muted");
       line.textContent = "📻 Listen: radio available — see Details";
       c.appendChild(line);
@@ -1007,39 +1013,44 @@
     document.body.appendChild(back);
   }
 
+  // Plain-English trust labels (the data keeps its internal confidence values).
+  var CONF_LABEL = { "confirmed": "Confirmed", "league-deal": "TV deal", "season": "Local TV", "unverified": "Not confirmed yet" };
+  function confTag(c) { return ' <span class="conf ' + esc(c) + '">' + esc(CONF_LABEL[c] || c) + "</span>"; }
   function detail(g, ranked) {
     var d = el("div", "detail");
     d.appendChild(el("h4", null, "Where to watch"));
     var ul = el("ul");
     ranked.forEach(function (r) {
       var li = el("li");
-      var tail = r.cat === "free" ? (" · " + esc(r.freeNote)) : (r.open ? " → " + esc(svcName(r.open)) + (r.viaBundle ? " (bundle)" : "") : "");
+      var sn = r.open ? svcName(r.open) : "";
+      var tail = r.cat === "free" ? (" · " + esc(r.freeNote)) : (sn && sn !== r.w.name ? " → " + esc(sn) + (r.viaBundle ? " (bundle)" : "") : "");
       li.innerHTML = '<i class="dot ' + r.color + '"></i> <b>' + esc(r.w.name) + "</b>" + tail +
-        (r.w.lang === "es" ? " · Spanish" : "") +
-        ' <span class="conf ' + r.w.confidence + '">' + r.w.confidence + "</span>";
-      if (r.cat === "free" && r.w.free_evidence) li.innerHTML += ' · free: ' + srcLink(r.w.free_evidence);
-      if (r.w.source) li.innerHTML += ' · ' + srcLink(r.w.source);
+        (r.w.lang === "es" ? " · Spanish" : "") + confTag(r.w.confidence);
+      if (/^https?:/.test(r.w.source || "")) li.innerHTML += ' · ' + srcLink(r.w.source);
+      if (r.w.why) li.appendChild(el("div", "muted", r.w.why));
       ul.appendChild(li);
     });
     if (!ranked.length) ul.appendChild(el("li", "muted", "No confirmed US TV/stream listing yet."));
     d.appendChild(ul);
 
-    if ((g.listen || []).length) {
+    // Radio: only listings we can stand behind (per-game or team flagship for the season).
+    var listen = (g.listen || []).filter(function (l) { return l.confidence !== "unverified"; });
+    if (listen.length) {
       d.appendChild(el("h4", null, "Where to listen"));
       var lu = el("ul");
-      g.listen.forEach(function (l) {
+      listen.forEach(function (l) {
         var li = el("li");
         var label = l.name + (l.team ? " (" + l.team + ")" : "") + (l.app ? " · " + l.app : "") + (l.lang === "es" ? " · Spanish" : "");
         var llink = safeUrl(l.link);
         li.innerHTML = llink ? '<a href="' + esc(llink) + '" target="_blank" rel="noopener">' + esc(label) + "</a>" : esc(label);
-        li.innerHTML += ' <span class="conf ' + esc(l.confidence) + '">' + esc(l.confidence) + "</span>";
-        if (l.source) li.innerHTML += " · " + srcLink(l.source);
-        if (l.note) li.appendChild(el("div", "muted", l.note));
+        li.innerHTML += ' <span class="conf ' + esc(l.confidence) + '">' + (l.kind === "team" ? "Team radio" : (l.confidence === "confirmed" ? "Confirmed" : "Season")) + "</span>";
+        if (/^https?:/.test(l.source || "")) li.innerHTML += " · " + srcLink(l.source);
         lu.appendChild(li);
       });
       d.appendChild(lu);
     }
-    var glink = safeUrl(g.link); if (glink) { var p = el("div"); p.style.marginTop = "8px"; p.innerHTML = '<a href="' + esc(glink) + '" target="_blank" rel="noopener">Game page ↗</a>'; d.appendChild(p); }
+    var glink = safeUrl(g.link);
+    if (glink && !/espn\.com/i.test(glink)) { var p = el("div"); p.style.marginTop = "8px"; p.innerHTML = '<a href="' + esc(glink) + '" target="_blank" rel="noopener">Game page ↗</a>'; d.appendChild(p); }
     return d;
   }
 
