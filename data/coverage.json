@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T16:02:04Z",
+ "generated": "2026-12-12T16:32:02Z",
  "leagues": {
   "New Zealand tour of Australia 2026/27": {
    "group": "Cricket",
@@ -595,6 +595,15 @@
    "listen_any": 0,
    "listen_team": 0
   },
+  "WTA": {
+   "group": "Tennis",
+   "league": "wta",
+   "games": 1,
+   "watch_confirmed": 0,
+   "watch_any": 1,
+   "listen_any": 0,
+   "listen_team": 0
+  },
   "CSA Provincial One-Day Challenge Division Two": {
    "group": "Cricket",
    "league": "csa-provincial-one-day-challenge-division-two",
@@ -682,15 +691,6 @@
    "games": 57,
    "watch_confirmed": 0,
    "watch_any": 0,
-   "listen_any": 0,
-   "listen_team": 0
-  },
-  "WTA": {
-   "group": "Tennis",
-   "league": "wta",
-   "games": 1,
-   "watch_confirmed": 0,
-   "watch_any": 1,
    "listen_any": 0,
    "listen_team": 0
   },
