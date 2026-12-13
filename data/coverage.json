@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T13:02:01Z",
+ "generated": "2026-12-13T13:32:02Z",
  "leagues": {
   "New Zealand tour of Australia 2026/27": {
    "group": "Cricket",
@@ -625,7 +625,7 @@
   "Women's National Cricket League": {
    "group": "Cricket",
    "league": "women-s-national-cricket-league",
-   "games": 4,
+   "games": 5,
    "watch_confirmed": 0,
    "watch_any": 0,
    "listen_any": 0,
@@ -806,6 +806,15 @@
    "group": "Rugby",
    "league": "united-rugby-championship",
    "games": 8,
+   "watch_confirmed": 0,
+   "watch_any": 0,
+   "listen_any": 0,
+   "listen_team": 0
+  },
+  "Quadrangular Twenty20 Series (Thailand)": {
+   "group": "Cricket",
+   "league": "quadrangular-twenty20-series-thailand",
+   "games": 2,
    "watch_confirmed": 0,
    "watch_any": 0,
    "listen_any": 0,
