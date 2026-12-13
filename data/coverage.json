@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T13:32:02Z",
+ "generated": "2026-12-13T14:02:01Z",
  "leagues": {
   "New Zealand tour of Australia 2026/27": {
    "group": "Cricket",
@@ -184,7 +184,7 @@
   "WWE": {
    "group": "Fights",
    "league": "tsdb:wwe",
-   "games": 3,
+   "games": 4,
    "watch_confirmed": 0,
    "watch_any": 0,
    "listen_any": 0,
@@ -460,15 +460,6 @@
    "listen_any": 0,
    "listen_team": 0
   },
-  "Boxing": {
-   "group": "Fights",
-   "league": "tsdb:boxing",
-   "games": 3,
-   "watch_confirmed": 0,
-   "watch_any": 0,
-   "listen_any": 0,
-   "listen_team": 0
-  },
   "Cambodia tour of Indonesia 2026/27": {
    "group": "Cricket",
    "league": "cambodia-tour-of-indonesia-2026-27",
@@ -482,6 +473,15 @@
    "group": "Fights",
    "league": "tsdb:aew",
    "games": 4,
+   "watch_confirmed": 0,
+   "watch_any": 0,
+   "listen_any": 0,
+   "listen_team": 0
+  },
+  "Boxing": {
+   "group": "Fights",
+   "league": "tsdb:boxing",
+   "games": 3,
    "watch_confirmed": 0,
    "watch_any": 0,
    "listen_any": 0,
@@ -814,7 +814,7 @@
   "Quadrangular Twenty20 Series (Thailand)": {
    "group": "Cricket",
    "league": "quadrangular-twenty20-series-thailand",
-   "games": 2,
+   "games": 4,
    "watch_confirmed": 0,
    "watch_any": 0,
    "listen_any": 0,
