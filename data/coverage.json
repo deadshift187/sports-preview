@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T14:02:01Z",
+ "generated": "2026-12-13T14:32:02Z",
  "leagues": {
   "New Zealand tour of Australia 2026/27": {
    "group": "Cricket",
@@ -784,6 +784,15 @@
    "listen_any": 0,
    "listen_team": 0
   },
+  "Quadrangular Twenty20 Series (Thailand)": {
+   "group": "Cricket",
+   "league": "quadrangular-twenty20-series-thailand",
+   "games": 6,
+   "watch_confirmed": 0,
+   "watch_any": 0,
+   "listen_any": 0,
+   "listen_team": 0
+  },
   "Spanish Liga ASOBAL": {
    "group": "Other",
    "league": "tsdb:spanish-liga-asobal",
@@ -806,15 +815,6 @@
    "group": "Rugby",
    "league": "united-rugby-championship",
    "games": 8,
-   "watch_confirmed": 0,
-   "watch_any": 0,
-   "listen_any": 0,
-   "listen_team": 0
-  },
-  "Quadrangular Twenty20 Series (Thailand)": {
-   "group": "Cricket",
-   "league": "quadrangular-twenty20-series-thailand",
-   "games": 4,
    "watch_confirmed": 0,
    "watch_any": 0,
    "listen_any": 0,
