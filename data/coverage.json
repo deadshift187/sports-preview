@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T04:02:02Z",
+ "generated": "2026-12-13T04:32:02Z",
  "leagues": {
   "New Zealand tour of Australia 2026/27": {
    "group": "Cricket",
@@ -373,9 +373,9 @@
   "PLL Lacrosse": {
    "group": "Other",
    "league": "pll",
-   "games": 7,
-   "watch_confirmed": 7,
-   "watch_any": 7,
+   "games": 8,
+   "watch_confirmed": 8,
+   "watch_any": 8,
    "listen_any": 0,
    "listen_team": 0
   },
