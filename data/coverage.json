@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T11:02:01Z",
+ "generated": "2026-12-13T11:32:02Z",
  "leagues": {
   "New Zealand tour of Australia 2026/27": {
    "group": "Cricket",
@@ -608,6 +608,15 @@
    "group": "Fights",
    "league": "tsdb:cmll",
    "games": 3,
+   "watch_confirmed": 0,
+   "watch_any": 0,
+   "listen_any": 0,
+   "listen_team": 0
+  },
+  "TJPW": {
+   "group": "Fights",
+   "league": "tsdb:tjpw",
+   "games": 1,
    "watch_confirmed": 0,
    "watch_any": 0,
    "listen_any": 0,
