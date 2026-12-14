@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T14:02:02Z",
+ "generated": "2026-12-14T14:32:02Z",
  "leagues": {
   "New Zealand tour of Australia 2026/27": {
    "group": "Cricket",
@@ -634,11 +634,11 @@
   "College Football": {
    "group": "Football",
    "league": "cfb",
-   "games": 47,
-   "watch_confirmed": 47,
-   "watch_any": 47,
-   "listen_any": 47,
-   "listen_team": 11
+   "games": 11,
+   "watch_confirmed": 11,
+   "watch_any": 11,
+   "listen_any": 11,
+   "listen_team": 3
   },
   "India Women tour of South Africa 2026/27": {
    "group": "Cricket",
