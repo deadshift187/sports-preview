@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T19:02:02Z",
+ "generated": "2026-12-15T19:32:02Z",
  "leagues": {
   "DP World Tour": {
    "group": "Golf",
@@ -203,7 +203,7 @@
    "group": "Basketball",
    "league": "wcbb",
    "games": 411,
-   "watch_confirmed": 381,
+   "watch_confirmed": 383,
    "watch_any": 411,
    "listen_any": 20,
    "listen_team": 20
