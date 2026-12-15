@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T13:32:03Z",
+ "generated": "2026-12-15T14:02:03Z",
  "leagues": {
   "DP World Tour": {
    "group": "Golf",
@@ -298,9 +298,9 @@
    "listen_any": 0,
    "listen_team": 0
   },
-  "Bhutan Tri-Nation T20I Series 2026/27": {
+  "Bhutan Tri-Nation T20I Series": {
    "group": "Cricket",
-   "league": "bhutan-tri-nation-t20i-series-2026-27",
+   "league": "bhutan-tri-nation-t20i-series",
    "games": 8,
    "watch_confirmed": 0,
    "watch_any": 0,
