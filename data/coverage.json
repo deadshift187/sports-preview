@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T02:32:01Z",
+ "generated": "2026-12-16T03:02:01Z",
  "leagues": {
   "DP World Tour": {
    "group": "Golf",
@@ -248,7 +248,7 @@
    "group": "Soccer",
    "league": "epl",
    "games": 11,
-   "watch_confirmed": 1,
+   "watch_confirmed": 11,
    "watch_any": 11,
    "listen_any": 0,
    "listen_team": 0
@@ -581,8 +581,8 @@
    "group": "Soccer",
    "league": "efl",
    "games": 12,
-   "watch_confirmed": 0,
-   "watch_any": 0,
+   "watch_confirmed": 8,
+   "watch_any": 8,
    "listen_any": 0,
    "listen_team": 0
   },
