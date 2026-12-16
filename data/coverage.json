@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T09:02:02Z",
+ "generated": "2026-12-16T09:32:02Z",
  "leagues": {
   "England Under-19s tour of Pakistan 2026/27": {
    "group": "Cricket",
@@ -37,24 +37,6 @@
    "listen_any": 0,
    "listen_team": 0
   },
-  "WWE": {
-   "group": "Fights",
-   "league": "tsdb:wwe",
-   "games": 5,
-   "watch_confirmed": 0,
-   "watch_any": 0,
-   "listen_any": 0,
-   "listen_team": 0
-  },
-  "Polish PlusLiga": {
-   "group": "Other",
-   "league": "tsdb:polish-plusliga",
-   "games": 5,
-   "watch_confirmed": 0,
-   "watch_any": 0,
-   "listen_any": 0,
-   "listen_team": 0
-  },
   "Plunket Shield": {
    "group": "Cricket",
    "league": "plunket-shield",
@@ -86,6 +68,15 @@
    "group": "Other",
    "league": "tsdb:pdc-darts",
    "games": 5,
+   "watch_confirmed": 0,
+   "watch_any": 0,
+   "listen_any": 0,
+   "listen_team": 0
+  },
+  "WWE": {
+   "group": "Fights",
+   "league": "tsdb:wwe",
+   "games": 4,
    "watch_confirmed": 0,
    "watch_any": 0,
    "listen_any": 0,
@@ -397,6 +388,15 @@
    "listen_any": 0,
    "listen_team": 0
   },
+  "Polish PlusLiga": {
+   "group": "Other",
+   "league": "tsdb:polish-plusliga",
+   "games": 4,
+   "watch_confirmed": 0,
+   "watch_any": 0,
+   "listen_any": 0,
+   "listen_team": 0
+  },
   "Conference League": {
    "group": "Soccer",
    "league": "uecl",
@@ -463,7 +463,7 @@
   "German 1. Bundesliga": {
    "group": "Other",
    "league": "tsdb:german-1-bundesliga",
-   "games": 8,
+   "games": 10,
    "watch_confirmed": 0,
    "watch_any": 0,
    "listen_any": 0,
@@ -631,6 +631,15 @@
    "listen_any": 0,
    "listen_team": 0
   },
+  "National T20 Silver League 2026/27": {
+   "group": "Cricket",
+   "league": "national-t20-silver-league-2026-27",
+   "games": 8,
+   "watch_confirmed": 0,
+   "watch_any": 0,
+   "listen_any": 0,
+   "listen_team": 0
+  },
   "CSA Provincial One-Day Challenge Division Two": {
    "group": "Cricket",
    "league": "csa-provincial-one-day-challenge-division-two",
@@ -644,6 +653,15 @@
    "group": "Cricket",
    "league": "csa-women-pro50-series-2026-27",
    "games": 2,
+   "watch_confirmed": 0,
+   "watch_any": 0,
+   "listen_any": 0,
+   "listen_team": 0
+  },
+  "Volleyliga Belgium": {
+   "group": "Other",
+   "league": "tsdb:volleyliga-belgium",
+   "games": 1,
    "watch_confirmed": 0,
    "watch_any": 0,
    "listen_any": 0,
