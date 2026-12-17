@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T21:32:03Z",
+ "generated": "2026-12-17T22:02:02Z",
  "leagues": {
   "Quaid-e-Azam Trophy Silver League 2026/27": {
    "group": "Cricket",
@@ -23,15 +23,6 @@
    "group": "Cricket",
    "league": "plunket-shield",
    "games": 3,
-   "watch_confirmed": 0,
-   "watch_any": 0,
-   "listen_any": 0,
-   "listen_team": 0
-  },
-  "Russian Volleyball Super League": {
-   "group": "Other",
-   "league": "tsdb:russian-volleyball-super-league",
-   "games": 12,
    "watch_confirmed": 0,
    "watch_any": 0,
    "listen_any": 0,
@@ -76,7 +67,7 @@
   "WWE": {
    "group": "Fights",
    "league": "tsdb:wwe",
-   "games": 5,
+   "games": 4,
    "watch_confirmed": 0,
    "watch_any": 0,
    "listen_any": 0,
@@ -158,6 +149,15 @@
    "group": "Cricket",
    "league": "mali-tour-of-gambia-2026-27",
    "games": 2,
+   "watch_confirmed": 0,
+   "watch_any": 0,
+   "listen_any": 0,
+   "listen_team": 0
+  },
+  "Russian Volleyball Super League": {
+   "group": "Other",
+   "league": "tsdb:russian-volleyball-super-league",
+   "games": 10,
    "watch_confirmed": 0,
    "watch_any": 0,
    "listen_any": 0,
