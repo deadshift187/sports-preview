@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T09:02:05Z",
+ "generated": "2026-12-18T09:32:03Z",
  "leagues": {
   "WTA": {
    "group": "Tennis",
@@ -347,6 +347,15 @@
    "group": "Cricket",
    "league": "england-lions-tour-of-south-africa-2026-27",
    "games": 1,
+   "watch_confirmed": 0,
+   "watch_any": 0,
+   "listen_any": 0,
+   "listen_team": 0
+  },
+  "ONE": {
+   "group": "Fights",
+   "league": "tsdb:one",
+   "games": 2,
    "watch_confirmed": 0,
    "watch_any": 0,
    "listen_any": 0,
