@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T02:32:02Z",
+ "generated": "2026-12-18T03:02:03Z",
  "leagues": {
   "Quaid-e-Azam Trophy Silver League 2026/27": {
    "group": "Cricket",
@@ -400,7 +400,7 @@
   "Thailand Tri-Nation T20I Series 2026/27": {
    "group": "Cricket",
    "league": "thailand-tri-nation-t20i-series-2026-27",
-   "games": 2,
+   "games": 7,
    "watch_confirmed": 0,
    "watch_any": 0,
    "listen_any": 0,
@@ -520,15 +520,6 @@
    "games": 1,
    "watch_confirmed": 1,
    "watch_any": 1,
-   "listen_any": 0,
-   "listen_team": 0
-  },
-  "Quadrangular Twenty20 Series (Thailand)": {
-   "group": "Cricket",
-   "league": "quadrangular-twenty20-series-thailand",
-   "games": 6,
-   "watch_confirmed": 0,
-   "watch_any": 0,
    "listen_any": 0,
    "listen_team": 0
   },
