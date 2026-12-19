@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T18:32:01Z",
+ "generated": "2026-12-19T19:02:01Z",
  "leagues": {
   "WTA": {
    "group": "Tennis",
@@ -85,7 +85,7 @@
   "PDC Darts": {
    "group": "Other",
    "league": "tsdb:pdc-darts",
-   "games": 2,
+   "games": 5,
    "watch_confirmed": 0,
    "watch_any": 0,
    "listen_any": 0,
