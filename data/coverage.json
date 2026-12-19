@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T08:32:02Z",
+ "generated": "2026-12-19T09:02:02Z",
  "leagues": {
   "WTA": {
    "group": "Tennis",
@@ -19,28 +19,10 @@
    "listen_any": 0,
    "listen_team": 0
   },
-  "WWE": {
-   "group": "Fights",
-   "league": "tsdb:wwe",
-   "games": 4,
-   "watch_confirmed": 0,
-   "watch_any": 0,
-   "listen_any": 0,
-   "listen_team": 0
-  },
   "New Zealand tour of Australia 2026/27": {
    "group": "Cricket",
    "league": "new-zealand-tour-of-australia-2026-27",
    "games": 2,
-   "watch_confirmed": 0,
-   "watch_any": 0,
-   "listen_any": 0,
-   "listen_team": 0
-  },
-  "AEW": {
-   "group": "Fights",
-   "league": "tsdb:aew",
-   "games": 4,
    "watch_confirmed": 0,
    "watch_any": 0,
    "listen_any": 0,
@@ -86,24 +68,6 @@
    "group": "Cricket",
    "league": "logan-cup",
    "games": 2,
-   "watch_confirmed": 0,
-   "watch_any": 0,
-   "listen_any": 0,
-   "listen_team": 0
-  },
-  "Russian Volleyball Super League": {
-   "group": "Other",
-   "league": "tsdb:russian-volleyball-super-league",
-   "games": 7,
-   "watch_confirmed": 0,
-   "watch_any": 0,
-   "listen_any": 0,
-   "listen_team": 0
-  },
-  "Polish PlusLiga": {
-   "group": "Other",
-   "league": "tsdb:polish-plusliga",
-   "games": 4,
    "watch_confirmed": 0,
    "watch_any": 0,
    "listen_any": 0,
@@ -271,6 +235,15 @@
    "listen_any": 0,
    "listen_team": 0
   },
+  "Russian Volleyball Super League": {
+   "group": "Other",
+   "league": "tsdb:russian-volleyball-super-league",
+   "games": 5,
+   "watch_confirmed": 0,
+   "watch_any": 0,
+   "listen_any": 0,
+   "listen_team": 0
+  },
   "College Basketball (M)": {
    "group": "Basketball",
    "league": "mcbb",
@@ -288,6 +261,15 @@
    "watch_any": 22,
    "listen_any": 22,
    "listen_team": 5
+  },
+  "Polish PlusLiga": {
+   "group": "Other",
+   "league": "tsdb:polish-plusliga",
+   "games": 6,
+   "watch_confirmed": 0,
+   "watch_any": 0,
+   "listen_any": 0,
+   "listen_team": 0
   },
   "Serie A": {
    "group": "Soccer",
@@ -541,6 +523,15 @@
    "listen_any": 0,
    "listen_team": 0
   },
+  "AEW": {
+   "group": "Fights",
+   "league": "tsdb:aew",
+   "games": 3,
+   "watch_confirmed": 0,
+   "watch_any": 0,
+   "listen_any": 0,
+   "listen_team": 0
+  },
   "CSA Provincial One-Day Challenge Division Two": {
    "group": "Cricket",
    "league": "csa-provincial-one-day-challenge-division-two",
@@ -554,6 +545,15 @@
    "group": "Cricket",
    "league": "pakistan-women-tour-of-west-indies-2026-27",
    "games": 1,
+   "watch_confirmed": 0,
+   "watch_any": 0,
+   "listen_any": 0,
+   "listen_team": 0
+  },
+  "WWE": {
+   "group": "Fights",
+   "league": "tsdb:wwe",
+   "games": 3,
    "watch_confirmed": 0,
    "watch_any": 0,
    "listen_any": 0,
