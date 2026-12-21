@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T07:02:01Z",
+ "generated": "2026-12-21T07:32:01Z",
  "leagues": {
   "WTA": {
    "group": "Tennis",
@@ -478,10 +478,10 @@
    "listen_any": 0,
    "listen_team": 0
   },
-  "Bangladesh Women tour of New Zealand 2026/27": {
+  "ICC Women's Championship": {
    "group": "Cricket",
-   "league": "bangladesh-women-tour-of-new-zealand-2026-27",
-   "games": 1,
+   "league": "icc-women-s-championship",
+   "games": 2,
    "watch_confirmed": 0,
    "watch_any": 0,
    "listen_any": 0,
@@ -517,15 +517,6 @@
   "Philippines in Thailand T20I Match 2026/27": {
    "group": "Cricket",
    "league": "philippines-in-thailand-t20i-match-2026-27",
-   "games": 1,
-   "watch_confirmed": 0,
-   "watch_any": 0,
-   "listen_any": 0,
-   "listen_team": 0
-  },
-  "ICC Women's Championship": {
-   "group": "Cricket",
-   "league": "icc-women-s-championship",
    "games": 1,
    "watch_confirmed": 0,
    "watch_any": 0,
