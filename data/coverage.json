@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T23:32:01Z",
+ "generated": "2026-12-21T00:02:02Z",
  "leagues": {
   "WTA": {
    "group": "Tennis",
@@ -257,7 +257,7 @@
    "group": "Basketball",
    "league": "wcbb",
    "games": 257,
-   "watch_confirmed": 241,
+   "watch_confirmed": 242,
    "watch_any": 257,
    "listen_any": 8,
    "listen_team": 8
