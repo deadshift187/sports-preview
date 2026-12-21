@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T08:32:01Z",
+ "generated": "2026-12-21T09:02:01Z",
  "leagues": {
   "WTA": {
    "group": "Tennis",
@@ -397,15 +397,6 @@
    "listen_any": 0,
    "listen_team": 0
   },
-  "WWE": {
-   "group": "Fights",
-   "league": "tsdb:wwe",
-   "games": 4,
-   "watch_confirmed": 0,
-   "watch_any": 0,
-   "listen_any": 0,
-   "listen_team": 0
-  },
   "Vijay Hazare Trophy": {
    "group": "Cricket",
    "league": "vijay-hazare-trophy",
@@ -441,6 +432,15 @@
    "watch_any": 18,
    "listen_any": 18,
    "listen_team": 3
+  },
+  "WWE": {
+   "group": "Fights",
+   "league": "tsdb:wwe",
+   "games": 4,
+   "watch_confirmed": 0,
+   "watch_any": 0,
+   "listen_any": 0,
+   "listen_team": 0
   },
   "Philippines in Thailand T20I Match 2026/27": {
    "group": "Cricket",
