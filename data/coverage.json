@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T16:02:01Z",
+ "generated": "2026-12-22T16:32:01Z",
  "leagues": {
   "New Zealand tour of Australia 2026/27": {
    "group": "Cricket",
@@ -37,10 +37,37 @@
    "listen_any": 0,
    "listen_team": 0
   },
+  "CMLL": {
+   "group": "Fights",
+   "league": "tsdb:cmll",
+   "games": 3,
+   "watch_confirmed": 0,
+   "watch_any": 0,
+   "listen_any": 0,
+   "listen_team": 0
+  },
+  "Marigold": {
+   "group": "Fights",
+   "league": "tsdb:marigold",
+   "games": 1,
+   "watch_confirmed": 0,
+   "watch_any": 0,
+   "listen_any": 0,
+   "listen_team": 0
+  },
   "PDC Darts": {
    "group": "Other",
    "league": "tsdb:pdc-darts",
    "games": 3,
+   "watch_confirmed": 0,
+   "watch_any": 0,
+   "listen_any": 0,
+   "listen_team": 0
+  },
+  "TJPW": {
+   "group": "Fights",
+   "league": "tsdb:tjpw",
+   "games": 1,
    "watch_confirmed": 0,
    "watch_any": 0,
    "listen_any": 0,
@@ -95,15 +122,6 @@
    "group": "Cricket",
    "league": "big-bash-league",
    "games": 9,
-   "watch_confirmed": 0,
-   "watch_any": 0,
-   "listen_any": 0,
-   "listen_team": 0
-  },
-  "NJPW": {
-   "group": "Fights",
-   "league": "tsdb:njpw",
-   "games": 1,
    "watch_confirmed": 0,
    "watch_any": 0,
    "listen_any": 0,
@@ -199,15 +217,6 @@
    "listen_any": 0,
    "listen_team": 0
   },
-  "NBA": {
-   "group": "Basketball",
-   "league": "nba",
-   "games": 66,
-   "watch_confirmed": 66,
-   "watch_any": 66,
-   "listen_any": 66,
-   "listen_team": 66
-  },
   "WWE": {
    "group": "Fights",
    "league": "tsdb:wwe",
@@ -216,6 +225,15 @@
    "watch_any": 0,
    "listen_any": 0,
    "listen_team": 0
+  },
+  "NBA": {
+   "group": "Basketball",
+   "league": "nba",
+   "games": 66,
+   "watch_confirmed": 66,
+   "watch_any": 66,
+   "listen_any": 66,
+   "listen_team": 66
   },
   "NFL": {
    "group": "Football",
