@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T11:32:01Z",
+ "generated": "2026-12-22T12:02:01Z",
  "leagues": {
   "New Zealand tour of Australia 2026/27": {
    "group": "Cricket",
@@ -211,7 +211,7 @@
   "WWE": {
    "group": "Fights",
    "league": "tsdb:wwe",
-   "games": 4,
+   "games": 5,
    "watch_confirmed": 0,
    "watch_any": 0,
    "listen_any": 0,
@@ -275,6 +275,15 @@
    "group": "Other",
    "league": "tsdb:polish-plusliga",
    "games": 5,
+   "watch_confirmed": 0,
+   "watch_any": 0,
+   "listen_any": 0,
+   "listen_team": 0
+  },
+  "Uzbekistan in Thailand T20I Series 2026/27": {
+   "group": "Cricket",
+   "league": "uzbekistan-in-thailand-t20i-series-2026-27",
+   "games": 2,
    "watch_confirmed": 0,
    "watch_any": 0,
    "listen_any": 0,
