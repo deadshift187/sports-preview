@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T18:02:01Z",
+ "generated": "2026-12-23T18:32:02Z",
  "leagues": {
   "CMLL": {
    "group": "Fights",
@@ -193,7 +193,7 @@
   "BCB D3 Trophy T20 2026/27": {
    "group": "Cricket",
    "league": "bcb-d3-trophy-t20-2026-27",
-   "games": 3,
+   "games": 10,
    "watch_confirmed": 0,
    "watch_any": 0,
    "listen_any": 0,
@@ -383,6 +383,15 @@
    "group": "Fights",
    "league": "tsdb:revpro",
    "games": 1,
+   "watch_confirmed": 0,
+   "watch_any": 0,
+   "listen_any": 0,
+   "listen_team": 0
+  },
+  "Jay Trophy (Men's Elite Cup)": {
+   "group": "Cricket",
+   "league": "jay-trophy-men-s-elite-cup",
+   "games": 2,
    "watch_confirmed": 0,
    "watch_any": 0,
    "listen_any": 0,
