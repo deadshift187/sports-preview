@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T17:32:01Z",
+ "generated": "2026-12-23T18:02:01Z",
  "leagues": {
   "CMLL": {
    "group": "Fights",
@@ -185,6 +185,15 @@
    "group": "Cricket",
    "league": "uzbekistan-in-thailand-t20i-series-2026-27",
    "games": 4,
+   "watch_confirmed": 0,
+   "watch_any": 0,
+   "listen_any": 0,
+   "listen_team": 0
+  },
+  "BCB D3 Trophy T20 2026/27": {
+   "group": "Cricket",
+   "league": "bcb-d3-trophy-t20-2026-27",
+   "games": 3,
    "watch_confirmed": 0,
    "watch_any": 0,
    "listen_any": 0,
