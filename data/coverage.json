@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T18:32:02Z",
+ "generated": "2026-12-24T19:02:02Z",
  "leagues": {
   "Bangladesh Women tour of New Zealand 2026/27": {
    "group": "Cricket",
@@ -139,7 +139,7 @@
   "AEW": {
    "group": "Fights",
    "league": "tsdb:aew",
-   "games": 1,
+   "games": 2,
    "watch_confirmed": 0,
    "watch_any": 0,
    "listen_any": 0,
