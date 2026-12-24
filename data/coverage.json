@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T03:02:02Z",
+ "generated": "2026-12-24T03:32:02Z",
  "leagues": {
   "CMLL": {
    "group": "Fights",
@@ -221,6 +221,15 @@
    "group": "Cricket",
    "league": "vijay-hazare-trophy",
    "games": 52,
+   "watch_confirmed": 0,
+   "watch_any": 0,
+   "listen_any": 0,
+   "listen_team": 0
+  },
+  "Korean V-League": {
+   "group": "Other",
+   "league": "tsdb:korean-v-league",
+   "games": 1,
    "watch_confirmed": 0,
    "watch_any": 0,
    "listen_any": 0,
