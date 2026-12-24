@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T12:32:02Z",
+ "generated": "2026-12-24T13:02:02Z",
  "leagues": {
   "Bangladesh Women tour of New Zealand 2026/27": {
    "group": "Cricket",
@@ -157,7 +157,7 @@
   "Korean V-League": {
    "group": "Other",
    "league": "tsdb:korean-v-league",
-   "games": 4,
+   "games": 3,
    "watch_confirmed": 0,
    "watch_any": 0,
    "listen_any": 0,
