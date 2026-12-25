@@ -1,33 +1,6 @@
 {
- "generated": "2026-12-25T09:32:01Z",
+ "generated": "2026-12-25T10:02:01Z",
  "leagues": {
-  "WWE": {
-   "group": "Fights",
-   "league": "tsdb:wwe",
-   "games": 5,
-   "watch_confirmed": 0,
-   "watch_any": 0,
-   "listen_any": 0,
-   "listen_team": 0
-  },
-  "German 1. Bundesliga": {
-   "group": "Other",
-   "league": "tsdb:german-1-bundesliga",
-   "games": 9,
-   "watch_confirmed": 0,
-   "watch_any": 0,
-   "listen_any": 0,
-   "listen_team": 0
-  },
-  "Volleyliga Belgium": {
-   "group": "Other",
-   "league": "tsdb:volleyliga-belgium",
-   "games": 1,
-   "watch_confirmed": 0,
-   "watch_any": 0,
-   "listen_any": 0,
-   "listen_team": 0
-  },
   "AEW": {
    "group": "Fights",
    "league": "tsdb:aew",
@@ -76,7 +49,7 @@
   "Korean V-League": {
    "group": "Other",
    "league": "tsdb:korean-v-league",
-   "games": 3,
+   "games": 4,
    "watch_confirmed": 0,
    "watch_any": 0,
    "listen_any": 0,
@@ -85,7 +58,7 @@
   "Korean Womens V-League": {
    "group": "Other",
    "league": "tsdb:korean-womens-v-league",
-   "games": 4,
+   "games": 5,
    "watch_confirmed": 0,
    "watch_any": 0,
    "listen_any": 0,
@@ -135,6 +108,15 @@
    "watch_any": 22,
    "listen_any": 22,
    "listen_team": 7
+  },
+  "WWE": {
+   "group": "Fights",
+   "league": "tsdb:wwe",
+   "games": 4,
+   "watch_confirmed": 0,
+   "watch_any": 0,
+   "listen_any": 0,
+   "listen_team": 0
   },
   "NFL": {
    "group": "Football",
@@ -319,6 +301,15 @@
   "Primeira Liga": {
    "group": "Soccer",
    "league": "primeira",
+   "games": 7,
+   "watch_confirmed": 0,
+   "watch_any": 0,
+   "listen_any": 0,
+   "listen_team": 0
+  },
+  "German 1. Bundesliga": {
+   "group": "Other",
+   "league": "tsdb:german-1-bundesliga",
    "games": 7,
    "watch_confirmed": 0,
    "watch_any": 0,
