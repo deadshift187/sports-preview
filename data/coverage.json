@@ -1,15 +1,6 @@
 {
- "generated": "2026-12-26T08:02:02Z",
+ "generated": "2026-12-26T08:32:02Z",
  "leagues": {
-  "Boxing": {
-   "group": "Fights",
-   "league": "tsdb:boxing",
-   "games": 2,
-   "watch_confirmed": 0,
-   "watch_any": 0,
-   "listen_any": 0,
-   "listen_team": 0
-  },
   "Uzbekistan in Thailand T20I Series 2026/27": {
    "group": "Cricket",
    "league": "uzbekistan-in-thailand-t20i-series-2026-27",
@@ -301,7 +292,7 @@
   "German 1. Bundesliga": {
    "group": "Other",
    "league": "tsdb:german-1-bundesliga",
-   "games": 7,
+   "games": 10,
    "watch_confirmed": 0,
    "watch_any": 0,
    "listen_any": 0,
@@ -388,12 +379,30 @@
    "listen_any": 0,
    "listen_team": 0
   },
+  "Boxing": {
+   "group": "Fights",
+   "league": "tsdb:boxing",
+   "games": 1,
+   "watch_confirmed": 0,
+   "watch_any": 0,
+   "listen_any": 0,
+   "listen_team": 0
+  },
   "Saudi Pro League": {
    "group": "Soccer",
    "league": "saudi",
    "games": 9,
    "watch_confirmed": 0,
    "watch_any": 9,
+   "listen_any": 0,
+   "listen_team": 0
+  },
+  "World Snooker": {
+   "group": "Other",
+   "league": "tsdb:world-snooker",
+   "games": 1,
+   "watch_confirmed": 0,
+   "watch_any": 0,
    "listen_any": 0,
    "listen_team": 0
   },
