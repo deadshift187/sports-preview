@@ -1,69 +1,6 @@
 {
- "generated": "2026-12-27T01:49:38Z",
+ "generated": "2026-12-27T11:32:02Z",
  "leagues": {
-  "Uzbekistan in Thailand T20I Series 2026/27": {
-   "group": "Cricket",
-   "league": "uzbekistan-in-thailand-t20i-series-2026-27",
-   "games": 2,
-   "watch_confirmed": 0,
-   "watch_any": 0,
-   "listen_any": 0,
-   "listen_team": 0
-  },
-  "Korean V-League": {
-   "group": "Other",
-   "league": "tsdb:korean-v-league",
-   "games": 3,
-   "watch_confirmed": 0,
-   "watch_any": 0,
-   "listen_any": 0,
-   "listen_team": 0
-  },
-  "National T20 Cup Silver League 2026/27": {
-   "group": "Cricket",
-   "league": "national-t20-cup-silver-league-2026-27",
-   "games": 3,
-   "watch_confirmed": 0,
-   "watch_any": 0,
-   "listen_any": 0,
-   "listen_team": 0
-  },
-  "Korean Womens V-League": {
-   "group": "Other",
-   "league": "tsdb:korean-womens-v-league",
-   "games": 4,
-   "watch_confirmed": 0,
-   "watch_any": 0,
-   "listen_any": 0,
-   "listen_team": 0
-  },
-  "BCB D3 Trophy T20 2026/27": {
-   "group": "Cricket",
-   "league": "bcb-d3-trophy-t20-2026-27",
-   "games": 12,
-   "watch_confirmed": 0,
-   "watch_any": 0,
-   "listen_any": 0,
-   "listen_team": 0
-  },
-  "NBA": {
-   "group": "Basketball",
-   "league": "nba",
-   "games": 69,
-   "watch_confirmed": 68,
-   "watch_any": 69,
-   "listen_any": 69,
-   "listen_team": 69
-  },
-  "NFL": {
-   "group": "Football",
-   "league": "nfl",
-   "games": 18,
-   "watch_confirmed": 18,
-   "watch_any": 18,
-   "listen_any": 18,
-   "listen_team": 18
-  },
   "New Zealand tour of Australia 2026/27": {
    "group": "Cricket",
    "league": "new-zealand-tour-of-australia-2026-27",
@@ -82,10 +19,28 @@
    "listen_any": 0,
    "listen_team": 0
   },
+  "BCB D3 Trophy T20 2026/27": {
+   "group": "Cricket",
+   "league": "bcb-d3-trophy-t20-2026-27",
+   "games": 13,
+   "watch_confirmed": 0,
+   "watch_any": 0,
+   "listen_any": 0,
+   "listen_team": 0
+  },
+  "National T20 Cup Silver League 2026/27": {
+   "group": "Cricket",
+   "league": "national-t20-cup-silver-league-2026-27",
+   "games": 1,
+   "watch_confirmed": 0,
+   "watch_any": 0,
+   "listen_any": 0,
+   "listen_team": 0
+  },
   "Big Bash League": {
    "group": "Cricket",
    "league": "big-bash-league",
-   "games": 10,
+   "games": 11,
    "watch_confirmed": 0,
    "watch_any": 0,
    "listen_any": 0,
@@ -94,7 +49,7 @@
   "England tour of South Africa 2026/27": {
    "group": "Cricket",
    "league": "england-tour-of-south-africa-2026-27",
-   "games": 1,
+   "games": 2,
    "watch_confirmed": 0,
    "watch_any": 0,
    "listen_any": 0,
@@ -103,7 +58,7 @@
   "Indian Street Premier League": {
    "group": "Cricket",
    "league": "indian-street-premier-league",
-   "games": 9,
+   "games": 10,
    "watch_confirmed": 0,
    "watch_any": 0,
    "listen_any": 0,
@@ -121,16 +76,16 @@
   "Premier League": {
    "group": "Soccer",
    "league": "epl",
-   "games": 28,
+   "games": 30,
    "watch_confirmed": 15,
-   "watch_any": 28,
+   "watch_any": 30,
    "listen_any": 0,
    "listen_team": 0
   },
   "Polish PlusLiga": {
    "group": "Other",
    "league": "tsdb:polish-plusliga",
-   "games": 4,
+   "games": 5,
    "watch_confirmed": 0,
    "watch_any": 0,
    "listen_any": 0,
@@ -139,7 +94,7 @@
   "Scottish Premiership": {
    "group": "Soccer",
    "league": "spl",
-   "games": 16,
+   "games": 18,
    "watch_confirmed": 0,
    "watch_any": 0,
    "listen_any": 0,
@@ -148,7 +103,7 @@
   "United Rugby Championship": {
    "group": "Rugby",
    "league": "united-rugby-championship",
-   "games": 13,
+   "games": 14,
    "watch_confirmed": 0,
    "watch_any": 0,
    "listen_any": 0,
@@ -157,7 +112,7 @@
   "Gallagher Prem": {
    "group": "Rugby",
    "league": "gallagher-prem",
-   "games": 9,
+   "games": 10,
    "watch_confirmed": 0,
    "watch_any": 0,
    "listen_any": 0,
@@ -181,14 +136,32 @@
    "listen_any": 24,
    "listen_team": 8
   },
+  "NBA": {
+   "group": "Basketball",
+   "league": "nba",
+   "games": 72,
+   "watch_confirmed": 72,
+   "watch_any": 72,
+   "listen_any": 72,
+   "listen_team": 72
+  },
+  "NFL": {
+   "group": "Football",
+   "league": "nfl",
+   "games": 27,
+   "watch_confirmed": 27,
+   "watch_any": 27,
+   "listen_any": 27,
+   "listen_team": 27
+  },
   "NHL": {
    "group": "Hockey",
    "league": "nhl",
-   "games": 68,
-   "watch_confirmed": 67,
-   "watch_any": 68,
-   "listen_any": 68,
-   "listen_team": 68
+   "games": 73,
+   "watch_confirmed": 71,
+   "watch_any": 73,
+   "listen_any": 73,
+   "listen_team": 73
   },
   "New Zealand Cricket Women's Twenty20": {
    "group": "Cricket",
@@ -211,7 +184,7 @@
   "AEW": {
    "group": "Fights",
    "league": "tsdb:aew",
-   "games": 2,
+   "games": 3,
    "watch_confirmed": 0,
    "watch_any": 0,
    "listen_any": 0,
@@ -238,7 +211,7 @@
   "Major League 4-day Tournament 2026/27": {
    "group": "Cricket",
    "league": "major-league-4-day-tournament-2026-27",
-   "games": 6,
+   "games": 12,
    "watch_confirmed": 0,
    "watch_any": 0,
    "listen_any": 0,
@@ -256,7 +229,7 @@
   "French Top 14": {
    "group": "Rugby",
    "league": "french-top-14",
-   "games": 14,
+   "games": 15,
    "watch_confirmed": 0,
    "watch_any": 0,
    "listen_any": 0,
@@ -283,7 +256,7 @@
   "Primeira Liga": {
    "group": "Soccer",
    "league": "primeira",
-   "games": 8,
+   "games": 10,
    "watch_confirmed": 0,
    "watch_any": 0,
    "listen_any": 0,
@@ -292,7 +265,7 @@
   "German 1. Bundesliga": {
    "group": "Other",
    "league": "tsdb:german-1-bundesliga",
-   "games": 10,
+   "games": 12,
    "watch_confirmed": 0,
    "watch_any": 0,
    "listen_any": 0,
@@ -301,20 +274,20 @@
   "College Basketball (M)": {
    "group": "Basketball",
    "league": "mcbb",
-   "games": 372,
-   "watch_confirmed": 355,
-   "watch_any": 372,
+   "games": 397,
+   "watch_confirmed": 379,
+   "watch_any": 397,
    "listen_any": 21,
    "listen_team": 21
   },
   "College Basketball (W)": {
    "group": "Basketball",
    "league": "wcbb",
-   "games": 343,
-   "watch_confirmed": 325,
-   "watch_any": 343,
-   "listen_any": 14,
-   "listen_team": 14
+   "games": 392,
+   "watch_confirmed": 373,
+   "watch_any": 392,
+   "listen_any": 16,
+   "listen_team": 16
   },
   "RevPro": {
    "group": "Fights",
@@ -329,6 +302,15 @@
    "group": "Cricket",
    "league": "jay-trophy-men-s-elite-cup",
    "games": 4,
+   "watch_confirmed": 0,
+   "watch_any": 0,
+   "listen_any": 0,
+   "listen_team": 0
+  },
+  "President's Cup Grade-I (1-Day)": {
+   "group": "Cricket",
+   "league": "president-s-cup-grade-i-1-day",
+   "games": 16,
    "watch_confirmed": 0,
    "watch_any": 0,
    "listen_any": 0,
@@ -388,6 +370,24 @@
    "listen_any": 0,
    "listen_team": 0
   },
+  "Korean V-League": {
+   "group": "Other",
+   "league": "tsdb:korean-v-league",
+   "games": 2,
+   "watch_confirmed": 0,
+   "watch_any": 0,
+   "listen_any": 0,
+   "listen_team": 0
+  },
+  "Korean Womens V-League": {
+   "group": "Other",
+   "league": "tsdb:korean-womens-v-league",
+   "games": 2,
+   "watch_confirmed": 0,
+   "watch_any": 0,
+   "listen_any": 0,
+   "listen_team": 0
+  },
   "Saudi Pro League": {
    "group": "Soccer",
    "league": "saudi",
@@ -409,27 +409,54 @@
   "Serie A": {
    "group": "Soccer",
    "league": "seriea",
-   "games": 5,
-   "watch_confirmed": 5,
-   "watch_any": 5,
+   "games": 10,
+   "watch_confirmed": 10,
+   "watch_any": 10,
    "listen_any": 0,
    "listen_team": 0
   },
   "La Liga": {
    "group": "Soccer",
    "league": "laliga",
-   "games": 4,
-   "watch_confirmed": 4,
-   "watch_any": 4,
+   "games": 9,
+   "watch_confirmed": 9,
+   "watch_any": 9,
    "listen_any": 0,
    "listen_team": 0
   },
   "Ligue 1": {
    "group": "Soccer",
    "league": "ligue1",
-   "games": 5,
+   "games": 9,
    "watch_confirmed": 0,
-   "watch_any": 5,
+   "watch_any": 9,
+   "listen_any": 0,
+   "listen_team": 0
+  },
+  "ATP": {
+   "group": "Tennis",
+   "league": "atp",
+   "games": 1,
+   "watch_confirmed": 0,
+   "watch_any": 0,
+   "listen_any": 0,
+   "listen_team": 0
+  },
+  "WTA": {
+   "group": "Tennis",
+   "league": "wta",
+   "games": 1,
+   "watch_confirmed": 0,
+   "watch_any": 1,
+   "listen_any": 0,
+   "listen_team": 0
+  },
+  "Zimbabwe tour of India 2026/27": {
+   "group": "Cricket",
+   "league": "zimbabwe-tour-of-india-2026-27",
+   "games": 1,
+   "watch_confirmed": 0,
+   "watch_any": 0,
    "listen_any": 0,
    "listen_team": 0
   }
