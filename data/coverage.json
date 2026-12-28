@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T09:32:01Z",
+ "generated": "2026-12-28T10:02:01Z",
  "leagues": {
   "New Zealand tour of Australia 2026/27": {
    "group": "Cricket",
@@ -10,28 +10,10 @@
    "listen_any": 0,
    "listen_team": 0
   },
-  "WWE": {
-   "group": "Fights",
-   "league": "tsdb:wwe",
-   "games": 4,
-   "watch_confirmed": 0,
-   "watch_any": 0,
-   "listen_any": 0,
-   "listen_team": 0
-  },
   "England tour of South Africa 2026/27": {
    "group": "Cricket",
    "league": "england-tour-of-south-africa-2026-27",
    "games": 2,
-   "watch_confirmed": 0,
-   "watch_any": 0,
-   "listen_any": 0,
-   "listen_team": 0
-  },
-  "Polish PlusLiga": {
-   "group": "Other",
-   "league": "tsdb:polish-plusliga",
-   "games": 7,
    "watch_confirmed": 0,
    "watch_any": 0,
    "listen_any": 0,
@@ -199,6 +181,15 @@
    "listen_any": 0,
    "listen_team": 0
   },
+  "Polish PlusLiga": {
+   "group": "Other",
+   "league": "tsdb:polish-plusliga",
+   "games": 4,
+   "watch_confirmed": 0,
+   "watch_any": 0,
+   "listen_any": 0,
+   "listen_team": 0
+  },
   "NFL": {
    "group": "Football",
    "league": "nfl",
@@ -288,6 +279,15 @@
    "watch_any": 19,
    "listen_any": 19,
    "listen_team": 7
+  },
+  "WWE": {
+   "group": "Fights",
+   "league": "tsdb:wwe",
+   "games": 3,
+   "watch_confirmed": 0,
+   "watch_any": 0,
+   "listen_any": 0,
+   "listen_team": 0
   },
   "Philippines Women tour Indonesia 2026/27": {
    "group": "Cricket",
