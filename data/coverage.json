@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T02:15:09Z",
+ "generated": "2026-12-28T03:32:01Z",
  "leagues": {
   "New Zealand tour of Australia 2026/27": {
    "group": "Cricket",
@@ -274,20 +274,20 @@
   "College Basketball (M)": {
    "group": "Basketball",
    "league": "mcbb",
-   "games": 270,
-   "watch_confirmed": 259,
-   "watch_any": 270,
-   "listen_any": 17,
-   "listen_team": 17
+   "games": 397,
+   "watch_confirmed": 379,
+   "watch_any": 397,
+   "listen_any": 21,
+   "listen_team": 21
   },
   "College Basketball (W)": {
    "group": "Basketball",
    "league": "wcbb",
-   "games": 129,
-   "watch_confirmed": 125,
-   "watch_any": 129,
-   "listen_any": 6,
-   "listen_team": 6
+   "games": 392,
+   "watch_confirmed": 373,
+   "watch_any": 392,
+   "listen_any": 16,
+   "listen_team": 16
   },
   "RevPro": {
    "group": "Fights",
