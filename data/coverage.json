@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T01:32:01Z",
+ "generated": "2026-12-29T02:45:06Z",
  "leagues": {
   "New Zealand tour of Australia 2026/27": {
    "group": "Cricket",
@@ -221,7 +221,7 @@
    "group": "Hockey",
    "league": "nhl",
    "games": 69,
-   "watch_confirmed": 67,
+   "watch_confirmed": 69,
    "watch_any": 69,
    "listen_any": 69,
    "listen_team": 69
